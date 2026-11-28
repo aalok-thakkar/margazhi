@@ -1,0 +1,20 @@
+% Example for margazhi.sty.  Compile with pdflatex, lualatex or xelatex in
+% this folder (margazhi.sty and kolam-tikz.sty must be next to it or installed).
+\documentclass{article}
+\usepackage{xcolor}
+\usepackage{margazhi}
+\begin{document}
+\margazhi[height=2em]{MARGAZHI margazhi}
+
+\bigskip
+\margazhi[height=2em,bold]{MARGAZHI}
+
+% XeLaTeX keeps each new letter, colour and weight in memory until the page is
+% shipped; this break keeps each page within its default memory.
+\clearpage
+\margazhi[height=2em,ink=blue!60!black,face=orange]{4\$7\& 9(9}
+
+\bigskip
+Inline: the word \margazhi{KOLAM} on the baseline, and design 4 filled:
+\margazhidesign*{4}.
+\end{document}

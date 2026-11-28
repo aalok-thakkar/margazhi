@@ -1,0 +1,35 @@
+% Specimen of every glyph in Margazhi-Regular.otf, and the same in Margazhi-Bold.otf;
+% compile with lualatex in specimen/.
+\documentclass{article}
+\usepackage[margin=1.2cm,paperwidth=36cm,paperheight=32cm]{geometry}
+\usepackage{fontspec}
+\newfontfamily\kolam{Margazhi-Regular.otf}[Path=../fonts/otf/,HyphenChar=None,BoldFont=Margazhi-Bold.otf]
+\setmainfont{Helvetica}
+\pagestyle{empty}
+\parindent0pt
+\newcommand\cell[2]{\begin{tabular}[b]{@{}c@{}}{\kolam\fontsize{50}{54}\selectfont\char#1}\\[3pt]{\ttfamily #2}\end{tabular}\hspace{9pt}}
+\newcommand\heading[1]{\par\medskip{\large\bfseries #1}\par\smallskip}
+\begin{document}
+{\LARGE\bfseries Margazhi Regular: all 76 glyphs}
+
+\heading{Uppercase: filled letters}
+\cell{65}{A}\cell{66}{B}\cell{67}{C}\cell{68}{D}\cell{69}{E}\cell{70}{F}\cell{71}{G}\cell{72}{H}\cell{73}{I}\cell{74}{J}\cell{75}{K}\cell{76}{L}\cell{77}{M}\par\smallskip
+\cell{78}{N}\cell{79}{O}\cell{80}{P}\cell{81}{Q}\cell{82}{R}\cell{83}{S}\cell{84}{T}\cell{85}{U}\cell{86}{V}\cell{87}{W}\cell{88}{X}\cell{89}{Y}\cell{90}{Z}
+
+\heading{Lowercase: outline letters}
+\cell{97}{a}\cell{98}{b}\cell{99}{c}\cell{100}{d}\cell{101}{e}\cell{102}{f}\cell{103}{g}\cell{104}{h}\cell{105}{i}\cell{106}{j}\cell{107}{k}\cell{108}{l}\cell{109}{m}\par\smallskip
+\cell{110}{n}\cell{111}{o}\cell{112}{p}\cell{113}{q}\cell{114}{r}\cell{115}{s}\cell{116}{t}\cell{117}{u}\cell{118}{v}\cell{119}{w}\cell{120}{x}\cell{121}{y}\cell{122}{z}
+
+\heading{Designs, plain keys: outline}
+\cell{49}{1}\cell{50}{2}\cell{51}{3}\cell{52}{4}\cell{53}{5}\cell{54}{6}\cell{55}{7}\cell{56}{8}\par\smallskip
+\cell{57}{9}\cell{48}{0}\cell{45}{-}\cell{61}{=}
+
+\heading{Designs, shifted keys: filled}
+\cell{33}{!}\cell{64}{@}\cell{35}{\#}\cell{36}{\$}\cell{37}{\%}\cell{94}{\^{}}\cell{38}{\&}\cell{42}{*}\par\smallskip
+\cell{40}{(}\cell{41}{)}\cell{95}{\_}\cell{43}{+}
+
+\heading{Margazhi Regular and Margazhi Bold (2.5pt strands) at the same size}
+{\kolam\fontsize{50}{56}\selectfont
+KOLAM kolam 4\$7\&\hspace{1cm}{\normalfont\large Regular}\par
+\textbf{KOLAM kolam 4\$7\&}\hspace{1cm}{\normalfont\large Bold}\par}
+\end{document}

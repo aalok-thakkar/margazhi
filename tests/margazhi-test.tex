@@ -1,0 +1,46 @@
+% Test document for latex/margazhi.sty.  From the repository root:
+%   TEXINPUTS=latex: pdflatex -output-directory=/tmp tests/margazhi-test.tex
+\documentclass{article}
+\usepackage[margin=1.5cm]{geometry}
+\usepackage{xcolor}
+\usepackage{margazhi}
+\pagestyle{empty}
+\begin{document}
+\margazhi{MARGAZHI margazhi}
+
+\bigskip
+\margazhi[height=2em]{ABCDEFGHIJKLM}
+
+% XeLaTeX keeps each new letter and colour in memory until its page is
+% shipped, so pages hold at most about 28 of them.
+\clearpage
+\margazhi[height=2em]{nopqrstuvwxyz}
+
+\bigskip
+\margazhi[height=3em,ink=blue!60!black,face=orange]{KOLAM kolam}
+
+\bigskip
+Inline: the word \margazhi{KOLAM} sits on the baseline.
+
+\clearpage
+Designs as outlines, keys 1 to 0, - and =:
+
+\medskip
+\margazhi[height=2em]{1234567890-=}
+
+\clearpage
+Designs filled, the same keys with shift:
+
+\medskip
+\margazhi[height=2em]{!@\#\$\%^\&*()\_+}
+
+\bigskip
+By number: \margazhidesign{6} \margazhidesign*{6} \margazhidesign*[height=2em]{7}
+\margazhidesign*[height=2em,face=teal]{7}
+
+\bigskip
+Bold weight: \margazhi[bold,height=2em]{KOLAM kolam 4\$7\&}
+
+\bigskip
+A border: \margazhi[height=1.5em]{9(9 KOLAM 9(9}
+\end{document}

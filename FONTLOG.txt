@@ -1,0 +1,32 @@
+FONTLOG for Margazhi
+====================
+
+This file describes the Margazhi fonts and how they change over time.
+
+Basic font information
+----------------------
+
+Margazhi is a display typeface drawn as pulli kolam, the South Indian floor
+drawing in which a strand loops around a grid of dots. It has two weights,
+Regular and Bold, which differ in the width of the strand. Uppercase letters
+are filled (the enclosed channels are solid), lowercase letters are outlines,
+and twelve geometric designs sit on the keys 1 2 3 4 5 6 7 8 9 0 - = (outlines)
+and the same keys with Shift (filled).
+
+Every glyph is generated from a pulli bitmap and a list of channels by the
+scripts in source/, through the kolam-tikz LaTeX package. See README.md for how
+to build the fonts.
+
+ChangeLog
+---------
+
+2026-11-28 (Aalok Thakkar) Margazhi Version 1.000
+- First public release: Regular and Bold, A-Z, a-z, twelve designs, space and
+  no-break space; OTF, WOFF2 and WOFF; LaTeX package margazhi.sty.
+
+Acknowledgements
+----------------
+
+N: Aalok Thakkar
+W: https://github.com/aalok-thakkar/margazhi
+D: Design and generation of all glyphs

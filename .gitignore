@@ -1,0 +1,11 @@
+# TeX auxiliary files
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+# Build output
+build/
+dist/
+__pycache__/
+.DS_Store
