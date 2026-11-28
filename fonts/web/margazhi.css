@@ -15,3 +15,35 @@
   font-style: normal;
   font-display: swap;
 }
+@font-face {
+  font-family: "Margazhi Color";
+  src: url("MargazhiColor-Regular.woff2") format("woff2"),
+       url("MargazhiColor-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Margazhi Color";
+  src: url("MargazhiColor-Bold.woff2") format("woff2"),
+       url("MargazhiColor-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Margazhi Color Light";
+  src: url("MargazhiColorLight-Regular.woff2") format("woff2"),
+       url("MargazhiColorLight-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Margazhi Color Light";
+  src: url("MargazhiColorLight-Bold.woff2") format("woff2"),
+       url("MargazhiColorLight-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

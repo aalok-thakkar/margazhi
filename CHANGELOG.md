@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.100 (2026-11-29)
+
+- Colour fonts, Regular and Bold: Margazhi Color (white strands, red ochre
+  faces, earth-brown ground) and Margazhi Color Light (earth-brown strands,
+  red ochre faces, no ground). COLR/CPAL layers over the plain outlines.
+- Kerning for FJ, LT, LY, TJ, YJ, AT, DI, DT, FA, LV, PJ, QT, QV, QY, TA and
+  VJ, in every case combination.
+- The demo page has a name maker in place of the type tester: it draws any
+  text in colour and saves it as PNG or SVG.
+- The plain glyph outlines are unchanged.
+
 ## 1.000 (2026-11-28)
 
 First public release.

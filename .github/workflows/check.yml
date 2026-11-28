@@ -16,7 +16,6 @@ jobs:
         run: pip install fonttools shapely brotli fontbakery
       - name: Structural checks
         run: |
-          python tests/check-otf.py fonts/otf/Margazhi-Regular.otf
-          python tests/check-otf.py fonts/otf/Margazhi-Bold.otf
+          for f in fonts/otf/*.otf; do python tests/check-otf.py "$f" | tail -1; test "${PIPESTATUS[0]}" -eq 0; done
       - name: fontbakery universal profile
-        run: fontbakery check-universal fonts/otf/Margazhi-Regular.otf fonts/otf/Margazhi-Bold.otf
+        run: fontbakery check-universal fonts/otf/*.otf

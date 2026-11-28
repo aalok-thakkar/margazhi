@@ -7,8 +7,11 @@ Checks that every glyph decompiles, every contour is closed and simple,
 outer contours run counter-clockwise and holes clockwise, glyphs stay inside
 the font's vertical metrics (typo metrics match hhea and drive line
 spacing; win metrics do not clip), advance widths match the bitmaps, and every
-expected character is mapped.  Prints one line per problem and exits 1 if
-there are any.
+expected character is mapped.  In a colour font (COLR) every mapped glyph
+has layers, the faces and strands of a glyph do not overlap and together
+equal its plain outline, and the ground (when present) fills the advance from
+the descent to the ascent.  Prints one line per problem and exits 1 if there
+are any.
 """
 
 import sys
@@ -70,6 +73,31 @@ def check_glyph(font, name, problems):
     return region, len(rings)
 
 
+def check_colour(font, regions, problems):
+    """Append problems with the COLR layers of a colour font to problems."""
+    layers = font["COLR"].ColorLayers
+    if len(font["CPAL"].palettes[0]) != 3:
+        problems.append("CPAL palette does not have 3 colours (ground, faces, strands)")
+    ascent, descent = font["hhea"].ascent, font["hhea"].descent
+    for name in sorted(set(font.getBestCmap().values())):
+        if name not in layers:
+            if name != "space":  # without a ground the space has nothing to paint
+                problems.append(f"{name}: no colour layers")
+            continue
+        parts = {layer.colorID: regions[layer.name] for layer in layers[name]}
+        if 0 in parts:
+            advance = font["hmtx"][name][0]
+            if parts[0].symmetric_difference(shapely.box(0, descent, advance, ascent)).area > 1:
+                problems.append(f"{name}: ground is not the box 0..{advance} x {descent}..{ascent}")
+        if name == "space":
+            continue
+        drawing = parts.get(1, shapely.Polygon()).union(parts.get(2, shapely.Polygon()))
+        overlap = parts.get(1, shapely.Polygon()).intersection(parts.get(2, shapely.Polygon())).area
+        missing = drawing.symmetric_difference(regions[name]).area
+        if overlap > 1 or missing > 0.001 * regions[name].area:
+            problems.append(f"{name}: layers overlap by {overlap:.0f} or differ from the outline by {missing:.0f}")
+
+
 def main(path):
     font = TTFont(path)
     problems = []
@@ -89,8 +117,10 @@ def main(path):
     if os2.usWinAscent < head.yMax or os2.usWinDescent < -head.yMin:
         problems.append("OS/2 win metrics clip the glyphs")
     font["CFF "].cff[0].CharStrings  # decompiles the table
+    regions = {}
     for name in font.getGlyphOrder():
         region, count = check_glyph(font, name, problems)
+        regions[name] = region
         advance, lsb = font["hmtx"][name]
         if region.is_empty:
             if name not in ("space",):
@@ -104,6 +134,8 @@ def main(path):
         if abs(lsb - x0) > 1:
             problems.append(f"{name}: lsb {lsb} but outline starts at {x0}")
         print(f"{name:8} {count:4} contours  area {region.area:9.0f}  advance {advance}")
+    if "COLR" in font:
+        check_colour(font, regions, problems)
     for problem in problems:
         print("PROBLEM", problem)
     print(f"{len(font.getGlyphOrder())} glyphs, {len(problems)} problem(s)")

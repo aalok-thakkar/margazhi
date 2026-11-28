@@ -17,7 +17,7 @@
       <header>
         <a class="logo" href="./index.html"><img src="./webpage_files/margazhi-kolam.webp" alt="Margazhi" width="2000" height="276" /></a>
         <h1>A kolam typeface</h1>
-        <p class="tagline">Free &middot; Regular and Bold &middot; OTF, web fonts and LaTeX</p>
+        <p class="tagline">Free &middot; Regular and Bold &middot; Plain and colour &middot; OTF, web fonts and LaTeX</p>
         <nav>
           <a href="./index.html" aria-current="page">Typeface</a>
           <a href="./glyphs.html">Glyphs</a>
@@ -41,6 +41,8 @@
         <dl class="facts">
           <dt>Weights</dt>
           <dd>Regular (thin strands) and Bold (thicker strands)</dd>
+          <dt>Colour</dt>
+          <dd>Margazhi Color (on an earth-brown ground) and Margazhi Color Light (for white pages)</dd>
           <dt>Glyphs</dt>
           <dd>A&ndash;Z filled, a&ndash;z outline, twelve designs in outline and filled</dd>
           <dt>Formats</dt>
@@ -49,14 +51,17 @@
           <dd>SIL Open Font License 1.1, free for any use</dd>
         </dl>
 
-        <h2>Try it</h2>
-        <div class="tester">
-          <textarea id="tester" rows="2" spellcheck="false" aria-label="Type to try Margazhi">kolam 1</textarea>
+        <h2>Name maker</h2>
+        <div class="maker">
+          <input id="name" type="text" value="KOLAM" spellcheck="false" autocomplete="off" aria-label="Text to draw in Margazhi" />
+          <div id="name-preview" class="maker-preview" aria-live="polite"></div>
           <div class="controls">
-            <label><input type="checkbox" id="bold" /> Bold</label>
-            <label>Size <input type="range" id="size" min="24" max="96" value="43" /></label>
-            <span>Uppercase is filled, lowercase is outline.</span>
+            <label><input type="checkbox" id="name-bold" /> Bold</label>
+            <label><input type="checkbox" id="name-ground" checked /> Brown ground</label>
+            <button type="button" id="save-png" class="button primary">Save PNG</button>
+            <button type="button" id="save-svg" class="button">Save SVG</button>
           </div>
+          <p class="note">Capitals are filled in red ochre; lowercase letters are outlines.</p>
         </div>
 
         <h2>Sample words</h2>
@@ -66,7 +71,7 @@
         <figure><img src="./webpage_files/ekadashi.webp" alt="EKADASHI" width="1600" height="239" loading="lazy" /></figure>
         <figure>
           <img src="./webpage_files/kolam.webp" alt="KOLAM" width="1600" height="355" loading="lazy" />
-          <figcaption>Drawn in colour with the LaTeX package; the installed font is one colour.</figcaption>
+          <figcaption>Drawn with the LaTeX package. Margazhi Color gives the same colours in other apps.</figcaption>
         </figure>
 
         <h2>Designs</h2>
@@ -92,11 +97,14 @@
           <strong>On a computer:</strong> download the zip, open <code>fonts/otf</code>, and install
           <code>Margazhi-Regular.otf</code> and <code>Margazhi-Bold.otf</code> (double-click on macOS,
           right-click and Install on Windows, copy to <code>~/.local/share/fonts</code> on Linux). Then choose
-          Margazhi from the font menu.
+          Margazhi from the font menu. For colour, also install the <code>MargazhiColor</code> and
+          <code>MargazhiColorLight</code> files; they show in colour in Pages, Keynote, Microsoft Office,
+          Figma and web browsers.
         </p>
         <p><strong>On the web:</strong> copy <code>fonts/web</code> to your site.</p>
         <pre><code>&lt;link rel="stylesheet" href="fonts/web/margazhi.css"&gt;
-&lt;p style="font-family: Margazhi"&gt;KOLAM kolam&lt;/p&gt;</code></pre>
+&lt;p style="font-family: Margazhi"&gt;KOLAM kolam&lt;/p&gt;
+&lt;p style="font-family: 'Margazhi Color'"&gt;KOLAM kolam&lt;/p&gt;</code></pre>
         <p>
           <strong>In LaTeX:</strong> <code>margazhi.sty</code> draws the letters with TikZ in colour, with
           pdfLaTeX, LuaLaTeX or XeLaTeX.
@@ -127,14 +135,6 @@
         Font License 1.1; code under the MIT License.
       </footer>
     </div>
-    <script>
-      const tester = document.getElementById("tester");
-      document.getElementById("bold").addEventListener("change", (event) => {
-        tester.style.fontWeight = event.target.checked ? "700" : "400";
-      });
-      document.getElementById("size").addEventListener("input", (event) => {
-        tester.style.fontSize = event.target.value + "px";
-      });
-    </script>
+    <script src="./webpage_files/name-maker.js"></script>
   </body>
 </html>

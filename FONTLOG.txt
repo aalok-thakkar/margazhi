@@ -11,7 +11,9 @@ drawing in which a strand loops around a grid of dots. It has two weights,
 Regular and Bold, which differ in the width of the strand. Uppercase letters
 are filled (the enclosed channels are solid), lowercase letters are outlines,
 and twelve geometric designs sit on the keys 1 2 3 4 5 6 7 8 9 0 - = (outlines)
-and the same keys with Shift (filled).
+and the same keys with Shift (filled). The colour families Margazhi Color
+and Margazhi Color Light layer the strands, the faces and (in Margazhi Color)
+an earth-brown ground in fixed colours.
 
 Every glyph is generated from a pulli bitmap and a list of channels by the
 scripts in source/, through the kolam-tikz LaTeX package. See README.md for how
@@ -19,6 +21,10 @@ to build the fonts.
 
 ChangeLog
 ---------
+
+2026-11-29 (Aalok Thakkar) Margazhi Version 1.100
+- Colour families Margazhi Color and Margazhi Color Light (COLR/CPAL), Regular
+  and Bold. Kerning for sixteen letter pairs. Plain outlines unchanged.
 
 2026-11-28 (Aalok Thakkar) Margazhi Version 1.000
 - First public release: Regular and Bold, A-Z, a-z, twelve designs, space and

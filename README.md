@@ -19,13 +19,20 @@ channel, and every closed channel of two or more cells is filled.
   gives the outline and the same key with Shift gives the filled design.
 - **Two weights**: Margazhi Regular (thin strands) and Margazhi Bold (thicker
   strands). The Bold button in most apps switches between them.
+- **Colour fonts**: Margazhi Color has white strands and red ochre faces on an
+  earth-brown ground that fills the line. Margazhi Color Light has earth-brown
+  strands and red ochre faces with no ground, for white pages. Both come in
+  Regular and Bold. Apps without colour font support show them in one colour.
+- **Kerning** for sixteen pairs such as LT, TA and FJ, in every case
+  combination.
 
-Version 1.000. The font has A–Z, a–z, the twelve designs and the space; it has
+Version 1.100. The font has A–Z, a–z, the twelve designs and the space; it has
 no digits or punctuation as such.
 
 **Download:** the latest zip is on the
 [releases page](https://github.com/aalok-thakkar/margazhi/releases). Try it in
-the browser on the [demo page](https://aalok-thakkar.github.io/margazhi/).
+the browser on the [demo page](https://aalok-thakkar.github.io/margazhi/),
+which also has a name maker that saves any text in colour as PNG or SVG.
 
 ## Designs
 
@@ -48,13 +55,20 @@ the browser on the [demo page](https://aalok-thakkar.github.io/margazhi/).
 
 The fonts are in `fonts/otf` (in the zip and in this repository).
 
-- **macOS**: double-click `Margazhi-Regular.otf` and `Margazhi-Bold.otf` and
-  choose Install, or copy them to `~/Library/Fonts`.
+- **macOS**: double-click `Margazhi-Regular.otf` and `Margazhi-Bold.otf` (and
+  the `MargazhiColor` and `MargazhiColorLight` files for colour) and choose
+  Install, or copy them to `~/Library/Fonts`.
 - **Windows**: right-click each file and choose Install (or Install for all
   users).
 - **Linux**: copy them to `~/.local/share/fonts` and run `fc-cache -f`.
 
-Restart any app that was open, then choose "Margazhi" from its font menu.
+Restart any app that was open, then choose "Margazhi", "Margazhi Color" or
+"Margazhi Color Light" from its font menu.
+
+The colour fonts use COLR/CPAL layers. They show in colour in Pages, Keynote,
+TextEdit, Microsoft Office, Figma and current web browsers. The ground of
+Margazhi Color fills the line from its descent to its ascent, so lines touch
+at single line spacing and show brown stripes between them at wider spacing.
 
 ## On the web
 
@@ -65,7 +79,9 @@ Copy `fonts/web` to your site and add:
 <p style="font-family: Margazhi">MARGAZHI margazhi 4$7&amp;</p>
 ```
 
-`font-weight: 700` selects Margazhi Bold. `index.html` is a sample page.
+`font-weight: 700` selects Margazhi Bold. The same CSS defines
+`font-family: "Margazhi Color"` and `"Margazhi Color Light"`. `index.html` is a
+sample page.
 
 ## In LaTeX
 
@@ -122,18 +138,20 @@ Requirements: Python 3 with `fonttools`, `shapely` and `brotli`; TeX Live with
 `pdftoppm`).
 
 ```bash
-make fonts      # fonts/otf/Margazhi-Regular.otf and Margazhi-Bold.otf
-make web        # fonts/web (WOFF2 and WOFF)
+make fonts      # fonts/otf: Margazhi, Margazhi Color, Margazhi Color Light
+make web        # fonts/web (WOFF2, WOFF and the name maker's glyph data)
 make sty        # latex/margazhi.sty
 make catalog    # catalog/: one sheet and notes per glyph
 make samples    # specimen/words: the sample words in colour
 make specimen   # specimen/specimen.pdf and .png
-make test       # structural checks of both fonts, LaTeX test in three engines
+make test       # structural checks of all fonts, LaTeX test in three engines
 make test-full  # also compares every glyph with its TikZ drawing, pixel by pixel
 make release    # dist/Margazhi-<version>.zip
 ```
 
-`tests/check-otf.py` checks contours, metrics and the character map;
+`tests/check-otf.py` checks contours, metrics, the character map and the
+colour layers; `source/kern-audit.py` measures the gap of every capital pair
+and proposes the kerning;
 `tests/compare-otf.py` renders each glyph from the font and from TikZ and
 reports pixels that do not match.
 

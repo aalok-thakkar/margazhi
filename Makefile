@@ -41,8 +41,10 @@ specimen:
 	  latexmk -c -silent specimen.tex >/dev/null
 
 test:
-	$(PYTHON) tests/check-otf.py fonts/otf/Margazhi-Regular.otf
-	$(PYTHON) tests/check-otf.py fonts/otf/Margazhi-Bold.otf
+	for f in fonts/otf/*.otf; do \
+	  out=$$($(PYTHON) tests/check-otf.py $$f) || { echo "$$out" | grep PROBLEM; exit 1; }; \
+	  echo "$$f: $$(echo "$$out" | tail -1)"; \
+	done
 	mkdir -p build
 	for e in pdflatex lualatex xelatex; do \
 	  $(TEXENV) $$e -interaction=nonstopmode -halt-on-error -output-directory=build \

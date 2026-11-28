@@ -7,7 +7,12 @@ Usage (from the repository root):
 
 writes fonts/otf/Margazhi-Regular.otf (strands 1.5pt, as in the TikZ glyphs) and
 fonts/otf/Margazhi-Bold.otf (strands 2.5pt), one family with two weights; name
-styles to build only those.
+styles to build only those.  Each style also writes the colour families
+(COLR/CPAL layers): MargazhiColor-<style>.otf with white strands and red ochre
+faces on an earth-brown ground that fills the line, and
+MargazhiColorLight-<style>.otf with earth-brown strands and red ochre faces
+and no ground, for light pages.  The colour fonts keep the plain outlines for
+apps that do not show colour.
 
 Uppercase A-Z are the filled glyphs (faces solid in the text colour) and
 lowercase a-z the outline glyphs (strands and pulli only).  The geometric
@@ -46,10 +51,31 @@ SPACE = 400  # advance width of the space
 DESCENT = 150  # line gap below the baseline, in font units
 ASCENT = 920  # above the tallest glyph of either weight, so both weights share line metrics
 FAMILY = "Margazhi"  # the font family name
+VERSION = "1.100"
 COPYRIGHT = "Copyright 2026 Aalok Thakkar"
 PROJECT_URL = "https://github.com/aalok-thakkar/margazhi"
-USE_TYPO_METRICS = 0x80  # fsSelection bit 7: line spacing from the typo metrics, so winDescent can be 0 (no outline goes below the baseline)
+USE_TYPO_METRICS = 0x80  # fsSelection bit 7: line spacing from the typo metrics, so winDescent can be 0 when no outline goes below the baseline
 STYLES = {"Regular": ("1.5pt", 400, 0x40, 0), "Bold": ("2.5pt", 700, 0x20, 1)}  # line width, weight class, fsSelection, macStyle
+COLOURS = {"ground": "3B2A20", "face": "A43C0E", "white": "FFFFFF"}
+
+
+def rgba(hex_colour: str, alpha: float = 1.0) -> tuple[float, float, float, float]:
+    """An RRGGBB colour as the RGBA floats CPAL takes."""
+    return tuple(int(hex_colour[i:i + 2], 16) / 255 for i in (0, 2, 4)) + (alpha,)
+
+
+# (family, with the ground, palette: ground, faces, strands)
+COLOUR_FAMILIES = [
+    (f"{FAMILY} Color", True, [rgba(COLOURS["ground"]), rgba(COLOURS["face"]), rgba(COLOURS["white"])]),
+    (f"{FAMILY} Color Light", False, [rgba(COLOURS["ground"]), rgba(COLOURS["face"]), rgba(COLOURS["ground"])]),
+]
+# Kerning of capital pairs, from source/kern-audit.py: half the space beyond
+# the HH gap is removed, in steps of half a pulli.  The lowercase letters have
+# the same shapes, so every case combination gets the same value.
+KERNING = {"FJ": -150, "LT": -100, "LY": -100, "TJ": -100, "YJ": -100,
+           "AT": -50, "DI": -50, "DT": -50, "FA": -50, "LV": -50, "PJ": -50,
+           "QT": -50, "QV": -50, "QY": -50, "TA": -50, "VJ": -50}
+UV2AGL_INVERSE = {name: code for code, name in UV2AGL.items()}
 NUMBER = re.compile(r"[-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?")
 
 
@@ -228,37 +254,95 @@ def notdef_charstring():
     return pen.getCharString()
 
 
-def build(directory: str, style: str) -> None:
-    """Render every letter and design, filled and as an outline, and write Margazhi-<style>.otf."""
-    line_width, weight, selection, mac_style = STYLES[style]
+def render(style: str) -> tuple[dict, dict, list[tuple[str, str]]]:
+    """Render every letter and design in a style, filled and as an outline.
+
+    Returns the region and advance width of each glyph by name, and the
+    (filled, outline) name pairs that come from the same drawing."""
+    line_width = STYLES[style][0]
     glyphs = load_glyphs()
-    charstrings = {".notdef": notdef_charstring(), "space": T2CharStringPen(SPACE, None).getCharString()}
-    metrics = {".notdef": (600, 50), "space": (SPACE, 0)}
-    cmap = {32: "space", 0xA0: "space"}
-    order = [".notdef", "space"]
+    regions, advances, pairs = {}, {}, []
     with tempfile.TemporaryDirectory() as workdir:
         for source, filled_key, outline_key in glyphs.font_glyphs():
             rows = glyphs.GLYPHS[source]
             columns = len(rows[0])
-            advance = (columns + glyphs.GAP) * UNIT
+            pairs.append((UV2AGL[ord(filled_key)], UV2AGL[ord(outline_key)]))
             for key, filled in [(filled_key, True), (outline_key, False)]:
                 name = UV2AGL[ord(key)]
                 svg = letter_svg(glyph_tex(glyphs, source, filled, line_width), workdir, name)
                 region = font_region(svg, columns, len(rows))
                 if region.bounds[3] > ASCENT:
                     raise SystemExit(f"{style} {name}: top {region.bounds[3]} above ASCENT {ASCENT}")
-                charstrings[name] = charstring(region, advance)
-                metrics[name] = (advance, int(region.bounds[0]))
-                cmap[ord(key)] = name
-                order.append(name)
+                regions[name] = region
+                advances[name] = (columns + glyphs.GAP) * UNIT
                 print(f"{style} {key} {name}: {len(getattr(region, 'geoms', [region]))} part(s), "
                       f"bounds {[int(v) for v in region.bounds]}", file=sys.stderr)
-    ps_name = f"{FAMILY}-{style}"
+    return regions, advances, pairs
+
+
+def ground_region(advance: int):
+    """The earth-brown rectangle behind a colour glyph: the full advance, from the descent to the ascent."""
+    return shapely.box(0, -DESCENT, advance, ASCENT)
+
+
+def colour_layers(regions: dict, advances: dict, pairs: list[tuple[str, str]], ground: bool) -> tuple[dict, dict]:
+    """Layer regions and the COLR layer list of every colour glyph.
+
+    Palette index 0 is the ground, 1 the faces, 2 the strands and pulli.  The
+    faces are the filled drawing minus the outline drawing, so the strands
+    are not painted twice and no face colour shows along their edges."""
+    layer_regions, layers = {}, {}
+    advances_used = sorted(set(advances.values()) | {SPACE})
+    if ground:
+        for advance in advances_used:
+            layer_regions[f"ground.{advance}"] = ground_region(advance)
+        layers["space"] = [(f"ground.{SPACE}", 0)]
+    for filled, outline in pairs:
+        strands = regions[outline]
+        faces = shapely.set_precision(shapely.make_valid(regions[filled].difference(strands)), 1)
+        layer_regions[f"{outline}.strand"] = strands
+        layer_regions[f"{filled}.face"] = faces
+        base = [(f"ground.{advances[filled]}", 0)] if ground else []
+        layers[filled] = base + [(f"{filled}.face", 1), (f"{outline}.strand", 2)]
+        layers[outline] = base + [(f"{outline}.strand", 2)]
+    return layer_regions, layers
+
+
+def kern_feature() -> str:
+    """The OpenType feature code of the kerning, for every case combination of each pair."""
+    rules = [f"  pos {UV2AGL[ord(a)]} {UV2AGL[ord(b)]} {value};"
+             for pair, value in KERNING.items()
+             for a in (pair[0], pair[0].lower()) for b in (pair[1], pair[1].lower())]
+    return "feature kern {\n" + "\n".join(rules) + "\n} kern;\n"
+
+
+def save_font(path: str, family: str, style: str, regions: dict, advances: dict, cmap: dict,
+              colour: tuple[dict, dict, list] | None = None) -> None:
+    """Write one OTF: the glyphs in regions (mapped by cmap), with COLR/CPAL when colour is given.
+
+    colour is (layer regions, layer lists by glyph, palette of RGBA tuples)."""
+    weight, selection, mac_style = STYLES[style][1:]
+    order = [".notdef", "space"] + list(regions)
+    charstrings = {".notdef": notdef_charstring(), "space": T2CharStringPen(SPACE, None).getCharString()}
+    metrics = {".notdef": (600, 50), "space": (SPACE, 0)}
+    shapes = dict(regions)
+    if colour:
+        layer_regions, layers, palette = colour
+        shapes.update(layer_regions)
+        order += list(layer_regions)
+    for name, region in shapes.items():
+        advance = advances.get(name) or advances.get(name.split(".")[0]) or int(name.split(".")[1])
+        charstrings[name] = charstring(region, advance)
+        metrics[name] = (advance, int(region.bounds[0]) if not region.is_empty else 0)
+    lowest = min((region.bounds[1] for region in shapes.values() if not region.is_empty), default=0)
+    win_descent = max(0, -round(lowest))  # 0 for the plain fonts; the colour ground reaches DESCENT
+    ps_family = family.replace(" ", "")
+    ps_name = f"{ps_family}-{style}"
     fb = FontBuilder(1000, isTTF=False)
     fb.setupGlyphOrder(order)
     fb.setupCharacterMap(cmap)
-    names = {"familyName": FAMILY, "styleName": style, "uniqueFontIdentifier": ps_name,
-             "fullName": f"{FAMILY} {style}", "psName": ps_name, "version": "Version 1.000",
+    names = {"familyName": family, "styleName": style, "uniqueFontIdentifier": ps_name,
+             "fullName": f"{family} {style}", "psName": ps_name, "version": f"Version {VERSION}",
              "copyright": COPYRIGHT, "designer": "Aalok Thakkar",
              "licenseDescription": "This Font Software is licensed under the SIL Open Font License, "
                                    "Version 1.1. This license is available with a FAQ at: "
@@ -266,7 +350,7 @@ def build(directory: str, style: str) -> None:
              "licenseInfoURL": "https://openfontlicense.org",
              "manufacturer": "Aalok Thakkar", "vendorURL": PROJECT_URL, "designerURL": PROJECT_URL,
              "sampleText": "MARGAZHI margazhi 4$7&"}
-    fb.setupCFF(ps_name, {"FullName": f"{FAMILY} {style}", "FamilyName": FAMILY, "Weight": style,
+    fb.setupCFF(ps_name, {"FullName": f"{family} {style}", "FamilyName": family, "Weight": style,
                           "Notice": COPYRIGHT},
                 {name: charstrings[name] for name in order}, {})
     fb.setupHorizontalMetrics(metrics)
@@ -275,14 +359,30 @@ def build(directory: str, style: str) -> None:
     panose = Panose()
     panose.bFamilyType = 4  # decorative
     fb.setupOS2(sTypoAscender=ASCENT, sTypoDescender=-DESCENT, sTypoLineGap=0, usWinAscent=ASCENT,
-                usWinDescent=0, version=4, sCapHeight=ASCENT, sxHeight=ASCENT, usWeightClass=weight,
+                usWinDescent=win_descent, version=4, sCapHeight=ASCENT, sxHeight=ASCENT, usWeightClass=weight,
                 fsSelection=selection | USE_TYPO_METRICS, fsType=0, achVendID="NONE", panose=panose,
                 ulUnicodeRange1=0b11,  # Basic Latin and Latin-1 Supplement (the no-break space)
                 ulCodePageRange1=1)  # Latin 1
     fb.setupPost()
-    fb.updateHead(macStyle=mac_style)
+    fb.updateHead(macStyle=mac_style, fontRevision=float(VERSION))
+    fb.addOpenTypeFeatures(kern_feature())
+    if colour:
+        fb.setupCPAL([palette])
+        fb.setupCOLR(layers, version=0)
+    fb.save(path)
+
+
+def build(directory: str, style: str) -> None:
+    """Write Margazhi-<style>.otf and the two colour families in that style."""
+    regions, advances, pairs = render(style)
+    cmap = {32: "space", 0xA0: "space"}
+    cmap.update({UV2AGL_INVERSE[name]: name for name in regions})
     os.makedirs(directory, exist_ok=True)
-    fb.save(os.path.join(directory, ps_name + ".otf"))
+    save_font(os.path.join(directory, f"{FAMILY}-{style}.otf"), FAMILY, style, regions, advances, cmap)
+    for family, ground, palette in COLOUR_FAMILIES:
+        layer_regions, layers = colour_layers(regions, advances, pairs, ground)
+        path = os.path.join(directory, f"{family.replace(' ', '')}-{style}.otf")
+        save_font(path, family, style, regions, advances, cmap, (layer_regions, layers, palette))
 
 
 if __name__ == "__main__":
