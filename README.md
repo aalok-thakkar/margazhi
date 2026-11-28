@@ -96,6 +96,9 @@ With LuaLaTeX or XeLaTeX, use the installed fonts through fontspec:
 `HyphenChar=None` stops TeX from hyphenating words set in Margazhi: the font
 has no hyphen, and the `-` key is a design.
 
+LuaLaTeX shows the colour fonts in colour with the `colr` feature:
+`\newfontfamily\margazhicolor{Margazhi Color}[HyphenChar=None,RawFeature=+colr]`.
+
 The `latex` folder also has `margazhi.sty`, which draws the letters with TikZ
 (through `kolam-tikz.sty`) in colour, with red channels by default. It works
 with pdfLaTeX, LuaLaTeX and XeLaTeX:
