@@ -51,10 +51,11 @@
           <dd>SIL Open Font License 1.1, free for any use</dd>
         </dl>
 
-        <h2>Name maker</h2>
+        <h2>Try it</h2>
         <div class="maker">
           <input id="name" type="text" value="KOLAM" spellcheck="false" autocomplete="off" aria-label="Text to draw in Margazhi" />
           <div id="name-preview" class="maker-preview" aria-live="polite"></div>
+          <p id="name-empty" class="maker-empty" hidden>Type something above to see it in Margazhi.</p>
           <div class="controls">
             <label><input type="checkbox" id="name-bold" /> Bold</label>
             <label><input type="checkbox" id="name-ground" checked /> Brown ground</label>
@@ -117,7 +118,9 @@
         <p>
           Every glyph is generated. A glyph is a bitmap of pulli and a list of channels; a gate between two
           pulli is closed exactly when it lies between two cells of the same channel, and each closed channel
-          is filled. The drawings are made with the kolam-tikz LaTeX package and converted to font outlines.
+          is filled. The drawings are made with
+          <a href="https://github.com/aalok-thakkar/kolam-tikz">kolam-tikz</a>, a TikZ package for pulli kolam,
+          and converted to font outlines.
           The <a href="https://github.com/aalok-thakkar/margazhi/blob/main/catalog/README.md">glyph catalog</a>
           records how each letter was designed.
         </p>

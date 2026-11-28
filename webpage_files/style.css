@@ -152,7 +152,7 @@ nav a {
   font-weight: 700;
 }
 
-/* Controls under the name maker */
+/* Controls under the Try it box */
 
 .controls {
   display: flex;
@@ -176,7 +176,7 @@ nav a {
   accent-color: var(--accent);
 }
 
-/* Name maker */
+/* Try it box */
 
 .maker {
   margin: 0 0 14px;
@@ -196,17 +196,34 @@ nav a {
   outline-offset: 1px;
 }
 .maker-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 170px;
   margin-top: 10px;
-  min-height: 4em;
-  overflow-x: auto;
+  border: 1px solid var(--rule);
+}
+.maker-preview.transparent {
   /* a checkerboard shows where the image is transparent */
   background: repeating-conic-gradient(#d8cdb8 0% 25%, #f3ead8 0% 50%) 0 0 / 16px 16px;
 }
+.maker-preview[hidden] {
+  display: none;
+}
 .maker-preview svg {
   display: block;
-  max-width: 100%;
-  height: auto;
-  margin: 0 auto;
+}
+.maker-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 170px;
+  margin: 10px 0 0;
+  border: 1px solid var(--rule);
+  color: var(--muted);
+}
+.maker-empty[hidden] {
+  display: none;
 }
 .maker .controls .button {
   margin: 0;
@@ -221,6 +238,10 @@ nav a {
 }
 .maker .controls .button:hover {
   background: var(--link-rule);
+}
+.maker .controls .button:disabled {
+  opacity: 0.5;
+  cursor: default;
 }
 .note {
   color: var(--muted);

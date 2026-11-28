@@ -7,8 +7,8 @@
   red ochre faces, no ground). COLR/CPAL layers over the plain outlines.
 - Kerning for FJ, LT, LY, TJ, YJ, AT, DI, DT, FA, LV, PJ, QT, QV, QY, TA and
   VJ, in every case combination.
-- The demo page has a name maker in place of the type tester: it draws any
-  text in colour and saves it as PNG or SVG.
+- The "Try it" box on the demo page draws any text in colour and saves it as
+  PNG or SVG.
 - The plain glyph outlines are unchanged.
 
 ## 1.000 (2026-11-28)

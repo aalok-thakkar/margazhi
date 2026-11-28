@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Write the web fonts and the glyph data of the name maker.
+"""Write the web fonts and the glyph data of the Try it box.
 
   python3 source/make-webfonts.py
 
 Reads fonts/otf/Margazhi*.otf and writes a .woff2 and a .woff of each to
-fonts/web.  Also writes fonts/web/margazhi-paths.json for the name maker on
+fonts/web.  Also writes fonts/web/margazhi-paths.json for the Try it box on
 the demo page: for each weight, each character's advance width and the names
 of its face and strand layers (from the COLR table of Margazhi Color), the
 SVG path data of each layer once (font units, y up, relative coordinates),

@@ -32,7 +32,7 @@ no digits or punctuation as such.
 **Download:** the latest zip is on the
 [releases page](https://github.com/aalok-thakkar/margazhi/releases). Try it in
 the browser on the [demo page](https://aalok-thakkar.github.io/margazhi/),
-which also has a name maker that saves any text in colour as PNG or SVG.
+where you can type any text and save it in colour as PNG or SVG.
 
 ## Designs
 
@@ -129,7 +129,9 @@ extra_mem_bot=30000000 xelatex file.tex
 
 Every glyph is generated. `source/kolam-glyphs.py` holds the pulli bitmap and
 the channels of each glyph; it writes TikZ drawings that `latex/kolam-tikz.sty`
-renders. `source/kolam-otf.py` compiles each drawing, converts it to SVG with
+renders. kolam-tikz, a TikZ package for pulli kolam, is developed at
+[github.com/aalok-thakkar/kolam-tikz](https://github.com/aalok-thakkar/kolam-tikz).
+`source/kolam-otf.py` compiles each drawing, converts it to SVG with
 pdftocairo, and replays the paint as filled outlines (with shapely) to make the
 OTF files. The glyph-by-glyph notes are in [catalog/README.md](catalog/README.md).
 
@@ -139,7 +141,7 @@ Requirements: Python 3 with `fonttools`, `shapely` and `brotli`; TeX Live with
 
 ```bash
 make fonts      # fonts/otf: Margazhi, Margazhi Color, Margazhi Color Light
-make web        # fonts/web (WOFF2, WOFF and the name maker's glyph data)
+make web        # fonts/web (WOFF2, WOFF and the glyph data of the Try it box)
 make sty        # latex/margazhi.sty
 make catalog    # catalog/: one sheet and notes per glyph
 make samples    # specimen/words: the sample words in colour

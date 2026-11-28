@@ -1,14 +1,17 @@
-// Name maker: draws the typed text from the Margazhi Color glyph outlines as
+// Try it: draws the typed text from the Margazhi Color glyph outlines as
 // SVG, and saves it as SVG or PNG.  Copyright 2026 Aalok Thakkar. MIT License.
 
 const COLOURS = { ground: "#3B2A20", face: "#A43C0E", white: "#FFFFFF" };
 const PADDING = 150; // font units of ground around the text
 const PNG_SCALE = 0.5; // PNG pixels per font unit
+const PREVIEW_HEIGHT = 150; // largest preview height in CSS pixels
 
 const input = document.getElementById("name");
 const boldBox = document.getElementById("name-bold");
 const groundBox = document.getElementById("name-ground");
 const preview = document.getElementById("name-preview");
+const emptyNote = document.getElementById("name-empty");
+const saveButtons = [document.getElementById("save-png"), document.getElementById("save-svg")];
 let glyphData = null;
 
 // The glyphs of the text with their x positions, kerning applied.
@@ -70,8 +73,21 @@ function save(blob, filename) {
   setTimeout(() => URL.revokeObjectURL(link.href), 1000);
 }
 
+// Show the text at PREVIEW_HEIGHT, or smaller when it is too wide for the box.
 function update() {
-  if (glyphData) preview.innerHTML = currentSvg();
+  if (!glyphData) return;
+  const empty = layout(input.value, glyphData.regular).placed.length === 0;
+  preview.hidden = empty;
+  emptyNote.hidden = !empty;
+  saveButtons.forEach((button) => (button.disabled = empty));
+  preview.classList.toggle("transparent", !groundBox.checked);
+  if (empty) return;
+  preview.innerHTML = currentSvg();
+  const svg = preview.querySelector("svg");
+  const [, , width, height] = svg.getAttribute("viewBox").split(" ").map(Number);
+  const shown = Math.min(PREVIEW_HEIGHT, (preview.clientWidth * height) / width);
+  svg.style.height = shown + "px";
+  svg.style.width = (shown * width) / height + "px";
 }
 
 function saveSvg() {
@@ -92,6 +108,7 @@ function savePng() {
 }
 
 input.addEventListener("input", update);
+window.addEventListener("resize", update);
 boldBox.addEventListener("change", update);
 groundBox.addEventListener("change", update);
 document.getElementById("save-svg").addEventListener("click", saveSvg);
