@@ -1,75 +1,141 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Margazhi: a typeface drawn as pulli kolam</title>
-<meta name="description" content="Margazhi is a free typeface drawn as pulli kolam: filled uppercase, outline lowercase, twelve geometric designs, two weights.">
-<link rel="stylesheet" href="fonts/web/margazhi.css">
-<style>
-  body { margin: 0; font-family: system-ui, sans-serif; color: #2a1d15; background: #f7f1e8; }
-  main { max-width: 960px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
-  h1 { font-family: "Margazhi"; font-size: clamp(2.5rem, 9vw, 5.5rem); margin: 0 0 .5rem; line-height: 1.1; font-weight: 400; }
-  .glyphs { font-family: "Margazhi"; line-height: 1.25; overflow-wrap: anywhere; }
-  .large { font-size: clamp(2rem, 7vw, 4rem); }
-  .medium { font-size: clamp(1.5rem, 4vw, 2.5rem); }
-  .bold { font-weight: 700; }
-  textarea { width: 100%; box-sizing: border-box; font-family: "Margazhi"; font-size: 3rem; padding: .5rem;
-             border: 1px solid #c9b8a3; background: #fffaf3; color: inherit; resize: vertical; }
-  label { display: block; margin: 1.5rem 0 .25rem; font-weight: 600; }
-  table { border-collapse: collapse; margin-top: .5rem; }
-  td, th { padding: .25rem .75rem; text-align: left; vertical-align: middle; }
-  td.glyphs { font-size: 2rem; }
-  code { background: #efe4d6; padding: 0 .25rem; }
-  a { color: #8a3209; }
-</style>
-</head>
-<body>
-<main>
-<h1>MARGAZHI</h1>
-<p>A free typeface drawn as pulli kolam: strands looping around a grid of dots. Uppercase
-letters are filled, lowercase letters are outlines, and twelve geometric designs sit on the
-number row. Two weights: Regular and Bold.</p>
-<p><a href="https://github.com/aalok-thakkar/margazhi">Download and source on GitHub</a></p>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Margazhi: a typeface drawn as pulli kolam</title>
+    <meta name="description" content="Margazhi is a free typeface drawn as pulli kolam: filled uppercase, outline lowercase, twelve geometric designs, two weights." />
+    <link rel="icon" href="data:," />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Catamaran:wght@400;600&display=swap" />
+    <link rel="stylesheet" href="./webpage_files/style.css" />
+  </head>
 
-<label for="try">Type here</label>
-<textarea id="try" rows="2">MARGAZHI margazhi 4$7&amp;</textarea>
-<label><input type="checkbox" id="weight"> Bold</label>
+  <body>
+    <div id="content">
+      <header>
+        <a class="logo" href="./index.html"><img src="./webpage_files/margazhi-kolam.webp" alt="Margazhi" width="2000" height="278" /></a>
+        <h1>A typeface drawn as pulli kolam</h1>
+        <p class="tagline">Free &middot; Regular and Bold &middot; OTF, web fonts and LaTeX</p>
+        <nav>
+          <a href="./index.html" aria-current="page">Typeface</a>
+          <a href="./glyphs.html">Glyphs</a>
+          <a href="https://github.com/aalok-thakkar/margazhi">Source</a>
+        </nav>
+      </header>
 
-<h2>Regular</h2>
-<p class="glyphs large">ABCDEFGHIJKLM NOPQRSTUVWXYZ</p>
-<p class="glyphs large">abcdefghijklm nopqrstuvwxyz</p>
+      <main>
+        <p>
+          Margazhi is a typeface drawn as pulli kolam, the South Indian floor drawing in which a strand
+          loops around a grid of dots. It is named after the Tamil month, from mid-December to mid-January,
+          when kolams are drawn in front of homes every morning. Each letter is a kolam on a grid nine
+          pulli tall. Uppercase letters are filled, lowercase letters are outlines, and twelve geometric
+          designs sit on the number row.
+        </p>
 
-<h2>Bold</h2>
-<p class="glyphs large bold">ABCDEFGHIJKLM NOPQRSTUVWXYZ</p>
-<p class="glyphs large bold">abcdefghijklm nopqrstuvwxyz</p>
+        <p>
+          <a class="button primary" href="https://github.com/aalok-thakkar/margazhi/releases/latest">Download</a>
+          <a class="button" href="https://github.com/aalok-thakkar/margazhi">Source on GitHub</a>
+        </p>
 
-<h2>Designs</h2>
-<table>
-  <tr><th>Key</th><th>Outline</th><th>Key</th><th>Filled</th></tr>
-  <tr><td><code>1</code></td><td class="glyphs">1</td><td><code>!</code></td><td class="glyphs">!</td></tr>
-  <tr><td><code>2</code></td><td class="glyphs">2</td><td><code>@</code></td><td class="glyphs">@</td></tr>
-  <tr><td><code>3</code></td><td class="glyphs">3</td><td><code>#</code></td><td class="glyphs">#</td></tr>
-  <tr><td><code>4</code></td><td class="glyphs">4</td><td><code>$</code></td><td class="glyphs">$</td></tr>
-  <tr><td><code>5</code></td><td class="glyphs">5</td><td><code>%</code></td><td class="glyphs">%</td></tr>
-  <tr><td><code>6</code></td><td class="glyphs">6</td><td><code>^</code></td><td class="glyphs">^</td></tr>
-  <tr><td><code>7</code></td><td class="glyphs">7</td><td><code>&amp;</code></td><td class="glyphs">&amp;</td></tr>
-  <tr><td><code>8</code></td><td class="glyphs">8</td><td><code>*</code></td><td class="glyphs">*</td></tr>
-  <tr><td><code>9</code></td><td class="glyphs">9</td><td><code>(</code></td><td class="glyphs">(</td></tr>
-  <tr><td><code>0</code></td><td class="glyphs">0</td><td><code>)</code></td><td class="glyphs">)</td></tr>
-  <tr><td><code>-</code></td><td class="glyphs">-</td><td><code>_</code></td><td class="glyphs">_</td></tr>
-  <tr><td><code>=</code></td><td class="glyphs">=</td><td><code>+</code></td><td class="glyphs">+</td></tr>
-</table>
+        <dl class="facts">
+          <dt>Weights</dt>
+          <dd>Regular (thin strands) and Bold (thicker strands)</dd>
+          <dt>Glyphs</dt>
+          <dd>A&ndash;Z filled, a&ndash;z outline, twelve designs in outline and filled</dd>
+          <dt>Formats</dt>
+          <dd>OTF for installing, WOFF2 and WOFF for the web, a LaTeX package</dd>
+          <dt>License</dt>
+          <dd>SIL Open Font License 1.1, free for any use</dd>
+        </dl>
 
-<h2>A border</h2>
-<p class="glyphs medium">9(9 MARGAZHI 9(9</p>
+        <h2>Try it</h2>
+        <div class="tester">
+          <textarea id="tester" rows="2" spellcheck="false" aria-label="Type to try Margazhi">KOLAM kolam 4$</textarea>
+          <div class="controls">
+            <label><input type="checkbox" id="bold" /> Bold</label>
+            <label>Size <input type="range" id="size" min="24" max="96" value="43" /></label>
+            <span>Uppercase is filled, lowercase is outline.</span>
+          </div>
+        </div>
 
-<p>Free under the SIL Open Font License 1.1. Copyright 2026 Aalok Thakkar.</p>
-</main>
-<script>
-  document.getElementById("weight").addEventListener("change", function (event) {
-    document.getElementById("try").style.fontWeight = event.target.checked ? "700" : "400";
-  });
-</script>
-</body>
+        <h2>Sample words</h2>
+        <figure><img src="./webpage_files/margashirsha.webp" alt="MARGASHIRSHA" width="1600" height="152" loading="lazy" /></figure>
+        <figure><img src="./webpage_files/tiruppavai.webp" alt="TIRUPPAVAI" width="1600" height="191" loading="lazy" /></figure>
+        <figure><img src="./webpage_files/vaikuntha.webp" alt="VAIKUNTHA" width="1600" height="201" loading="lazy" /></figure>
+        <figure><img src="./webpage_files/ekadashi.webp" alt="EKADASHI" width="1600" height="241" loading="lazy" /></figure>
+        <figure>
+          <img src="./webpage_files/kolam.webp" alt="KOLAM" width="1600" height="358" loading="lazy" />
+          <figcaption>Drawn in colour with the LaTeX package; the installed font is one colour.</figcaption>
+        </figure>
+
+        <h2>Designs</h2>
+        <p>The plain key gives the outline and the same key with Shift gives the filled design.</p>
+        <table class="designs">
+          <tr><th>Keys</th><th>Outline</th><th>Filled</th><th></th></tr>
+          <tr><td><kbd>1</kbd> <kbd>!</kbd></td><td class="kolam">1</td><td class="kolam">!</td><td>small square</td></tr>
+          <tr><td><kbd>2</kbd> <kbd>@</kbd></td><td class="kolam">2</td><td class="kolam">@</td><td>small diamond</td></tr>
+          <tr><td><kbd>3</kbd> <kbd>#</kbd></td><td class="kolam">3</td><td class="kolam">#</td><td>twin diamonds</td></tr>
+          <tr><td><kbd>4</kbd> <kbd>$</kbd></td><td class="kolam">4</td><td class="kolam">$</td><td>flower</td></tr>
+          <tr><td><kbd>5</kbd> <kbd>%</kbd></td><td class="kolam">5</td><td class="kolam">%</td><td>triangle</td></tr>
+          <tr><td><kbd>6</kbd> <kbd>^</kbd></td><td class="kolam">6</td><td class="kolam">^</td><td>flower with a filled centre</td></tr>
+          <tr><td><kbd>7</kbd> <kbd>&amp;</kbd></td><td class="kolam">7</td><td class="kolam">&amp;</td><td>star</td></tr>
+          <tr><td><kbd>8</kbd> <kbd>*</kbd></td><td class="kolam">8</td><td class="kolam">*</td><td>diamond ring</td></tr>
+          <tr><td><kbd>9</kbd> <kbd>(</kbd></td><td class="kolam">9</td><td class="kolam">(</td><td>three diamonds</td></tr>
+          <tr><td><kbd>0</kbd> <kbd>)</kbd></td><td class="kolam">0</td><td class="kolam">)</td><td>diamond with loose pulli</td></tr>
+          <tr><td><kbd>-</kbd> <kbd>_</kbd></td><td class="kolam">-</td><td class="kolam">_</td><td>square in a diamond ring</td></tr>
+          <tr><td><kbd>=</kbd> <kbd>+</kbd></td><td class="kolam">=</td><td class="kolam">+</td><td>two diamonds stacked</td></tr>
+        </table>
+
+        <h2>Using it</h2>
+        <p>
+          <strong>On a computer:</strong> download the zip, open <code>fonts/otf</code>, and install
+          <code>Margazhi-Regular.otf</code> and <code>Margazhi-Bold.otf</code> (double-click on macOS,
+          right-click and Install on Windows, copy to <code>~/.local/share/fonts</code> on Linux). Then choose
+          Margazhi from the font menu.
+        </p>
+        <p><strong>On the web:</strong> copy <code>fonts/web</code> to your site.</p>
+        <pre><code>&lt;link rel="stylesheet" href="fonts/web/margazhi.css"&gt;
+&lt;p style="font-family: Margazhi"&gt;KOLAM kolam&lt;/p&gt;</code></pre>
+        <p>
+          <strong>In LaTeX:</strong> <code>margazhi.sty</code> draws the letters with TikZ in colour, with
+          pdfLaTeX, LuaLaTeX or XeLaTeX.
+        </p>
+        <pre><code>\usepackage{margazhi}
+\margazhi{MARGAZHI margazhi}
+\margazhi[bold,ink=blue,face=orange]{KOLAM}</code></pre>
+
+        <h2>How it is made</h2>
+        <p>
+          Every glyph is generated. A glyph is a bitmap of pulli and a list of channels; a gate between two
+          pulli is closed exactly when it lies between two cells of the same channel, and each closed channel
+          is filled. The drawings are made with the kolam-tikz LaTeX package and converted to font outlines.
+          The <a href="https://github.com/aalok-thakkar/margazhi/blob/main/catalog/README.md">glyph catalog</a>
+          records how each letter was designed.
+        </p>
+
+        <h2>Related work</h2>
+        <p>
+          Kolam has inspired other typefaces. The Typecraft Initiative's
+          <a href="https://www.typecraftinitiative.org/">Kolam</a>, founded by Ishan Khosla, is a decorative
+          typeface based on sikku kolam and made with craft communities.
+        </p>
+      </main>
+
+      <footer>
+        Copyright 2026 <a href="https://aalok-thakkar.github.io/">Aalok Thakkar</a>. Fonts under the SIL Open
+        Font License 1.1; code under the MIT License.
+      </footer>
+    </div>
+    <script>
+      const tester = document.getElementById("tester");
+      document.getElementById("bold").addEventListener("change", (event) => {
+        tester.style.fontWeight = event.target.checked ? "700" : "400";
+      });
+      document.getElementById("size").addEventListener("input", (event) => {
+        tester.style.fontSize = event.target.value + "px";
+      });
+    </script>
+  </body>
 </html>

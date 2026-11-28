@@ -14,8 +14,8 @@ import zipfile
 from fontTools.ttLib import TTFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FILES = ["README.md", "OFL.txt", "LICENSE", "FONTLOG.txt", "CHANGELOG.md", "index.html"]
-FOLDERS = ["fonts", "latex", "specimen"]
+FILES = ["README.md", "OFL.txt", "LICENSE", "FONTLOG.txt", "CHANGELOG.md", "index.html", "glyphs.html"]
+FOLDERS = ["fonts", "latex", "specimen", "webpage_files"]
 SKIP = (".DS_Store", ".aux", ".log", ".fls", ".fdb_latexmk")
 
 
