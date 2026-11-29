@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.101 (2026-11-29)
+
+- S: the middle bar's top-right corner is rounded, and the red is 4 cells on
+  the top and bottom bars, 3 on each side and 3 in the centre.
+- U: both sides have red 3 over 3, so the letter is mirror symmetric.
+- The other glyphs are unchanged.
+
 ## 1.100 (2026-11-29)
 
 - Colour fonts, Regular and Bold: Margazhi Color (white strands, red ochre

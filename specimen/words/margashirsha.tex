@@ -347,10 +347,11 @@
     (41.25,5.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (40.5,6) -- (40.75,5.75) -- (41,5.5) -- (41.25,5.75) -- cycle;
   % S.bold, rule channels: 5 face(s) larger than one square
   \fill[kolam face]
+    (43,0) rectangle (44,1)
+    (43,4) rectangle (44,5)
     (43,5) rectangle (44,6)
     (43,6) rectangle (44,7)
     (44,0) rectangle (45,1)
-    (44,4) rectangle (45,5)
     (45,0) rectangle (46,1)
     (45,4) rectangle (46,5)
     (45,7) rectangle (46,8)
@@ -360,21 +361,26 @@
     (47,4) rectangle (48,5)
     (47,7) rectangle (48,8)
     (48,1) rectangle (49,2)
-    (48,2) rectangle (49,3);
+    (48,2) rectangle (49,3)
+    (48,3) rectangle (49,4)
+    (48,7) rectangle (49,8);
   \fill[kolampaper]
-    (43.25,4.75) -- (43.5,5) -- (43.25,5.25) -- (43,5.5) -- (42.75,5.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (43,4.5) -- (43.25,4.75) -- cycle
+    (43.25,-0.25) -- (43.5,0) -- (43.25,0.25) -- (43,0.5) -- (42.75,0.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
+    (43.25,0.75) -- (43.5,1) -- (43.25,1.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (43,0.5) -- (43.25,0.75) -- cycle
+    (43.25,3.75) -- (43.5,4) -- (43.25,4.25) -- (43,4.5) -- (42.75,4.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
+    (43.25,4.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] -- (43,5.5) -- (42.75,5.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (43,4.5) -- (43.25,4.75) -- cycle
     (43.25,5.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] -- (43,6.5) -- (42.75,6.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (43,5.5) -- (43.25,5.75) -- cycle
     (43.25,6.75) -- (43.5,7) -- (43.25,7.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (43,6.5) -- (43.25,6.75) -- cycle
-    (44.25,-0.25) -- (44.5,0) -- (44.25,0.25) -- (44,0.5) -- (43.75,0.25) -- (43.5,0) -- (43.75,-0.25) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
-    (44.25,0.75) -- (44.5,1) -- (44.25,1.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (43.5,1) -- (43.75,0.75) -- (44,0.5) -- (44.25,0.75) -- cycle
+    (44.25,-0.25) -- (44.5,0) -- (44.25,0.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (43.5,0) -- (43.75,-0.25) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
+    (44.25,0.75) -- (44.5,1) -- (44.25,1.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (43.5,1) -- (43.75,0.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
     (44.25,3.75) -- (44.5,4) -- (44.25,4.25) -- (44,4.5) -- (43.75,4.25) -- (43.5,4) -- (43.75,3.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
-    (44.25,4.75) -- (44.5,5) -- (44.25,5.25) -- (44,5.5) -- (43.75,5.25) -- (43.5,5) -- (43.75,4.75) -- (44,4.5) -- (44.25,4.75) -- cycle
+    (44.25,4.75) -- (44.5,5) -- (44.25,5.25) -- (44,5.5) -- (43.75,5.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (44,4.5) -- (44.25,4.75) -- cycle
     (44.25,5.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] -- (44,6.5) -- (43.75,6.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (44,5.5) -- (44.25,5.75) -- cycle
     (44.25,6.75) -- (44.5,7) -- (44.25,7.25) -- (44,7.5) -- (43.75,7.25) -- (43.5,7) -- (43.75,6.75) -- (44,6.5) -- (44.25,6.75) -- cycle
     (45.25,-0.25) -- (45.5,0) -- (45.25,0.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (44.5,0) -- (44.75,-0.25) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
     (45.25,0.75) -- (45.5,1) -- (45.25,1.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (44.5,1) -- (44.75,0.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
-    (45.25,3.75) -- (45.5,4) -- (45.25,4.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (44.5,4) -- (44.75,3.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
-    (45.25,4.75) -- (45.5,5) -- (45.25,5.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (44.5,5) -- (44.75,4.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
+    (45.25,3.75) -- (45.5,4) -- (45.25,4.25) -- (45,4.5) -- (44.75,4.25) -- (44.5,4) -- (44.75,3.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
+    (45.25,4.75) -- (45.5,5) -- (45.25,5.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (44.5,5) -- (44.75,4.75) -- (45,4.5) -- (45.25,4.75) -- cycle
     (45.25,6.75) -- (45.5,7) -- (45.25,7.25) -- (45,7.5) -- (44.75,7.25) -- (44.5,7) -- (44.75,6.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
     (45.25,7.75) -- (45.5,8) -- (45.25,8.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (44.5,8) -- (44.75,7.75) -- (45,7.5) -- (45.25,7.75) -- cycle
     (46.25,-0.25) -- (46.5,0) -- (46.25,0.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (45.5,0) -- (45.75,-0.25) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
@@ -391,14 +397,17 @@
     (47.25,7.75) -- (47.5,8) -- (47.25,8.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (46.5,8) -- (46.75,7.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
     (48.25,0.75) -- (48.5,1) -- (48.25,1.25) -- (48,1.5) -- (47.75,1.25) -- (47.5,1) -- (47.75,0.75) -- (48,0.5) -- (48.25,0.75) -- cycle
     (48.25,1.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] -- (48,2.5) -- (47.75,2.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (48,1.5) -- (48.25,1.75) -- cycle
-    (48.25,2.75) -- (48.5,3) -- (48.25,3.25) -- (48,3.5) -- (47.75,3.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (48,2.5) -- (48.25,2.75) -- cycle
+    (48.25,2.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] -- (48,3.5) -- (47.75,3.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (48,2.5) -- (48.25,2.75) -- cycle
     (48.25,3.75) -- (48.5,4) -- (48.25,4.25) -- (48,4.5) -- (47.75,4.25) -- (47.5,4) -- (47.75,3.75) -- (48,3.5) -- (48.25,3.75) -- cycle
-    (48.25,4.75) -- (48.5,5) -- (48.25,5.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (47.5,5) -- (47.75,4.75) -- (48,4.5) -- (48.25,4.75) -- cycle
-    (48.25,6.75) -- (48.5,7) -- (48.25,7.25) -- (48,7.5) -- (47.75,7.25) -- (47.5,7) -- (47.75,6.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
-    (48.25,7.75) -- (48.5,8) -- (48.25,8.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (47.5,8) -- (47.75,7.75) -- (48,7.5) -- (48.25,7.75) -- cycle
+    (48.25,4.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (47.5,5) -- (47.75,4.75) -- (48,4.5) -- (48.25,4.75) -- cycle
+    (48.25,6.75) -- (48.5,7) -- (48.25,7.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (47.5,7) -- (47.75,6.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
+    (48.25,7.75) -- (48.5,8) -- (48.25,8.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (47.5,8) -- (47.75,7.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
     (49.25,0.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] -- (49,1.5) -- (48.75,1.25) -- (48.5,1) -- (48.75,0.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
     (49.25,1.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] -- (49,2.5) -- (48.75,2.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (49,1.5) -- (49.25,1.75) -- cycle
-    (49.25,2.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] -- (49,3.5) -- (48.75,3.25) -- (48.5,3) -- (48.75,2.75) -- (49,2.5) -- (49.25,2.75) -- cycle;
+    (49.25,2.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] -- (49,3.5) -- (48.75,3.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (49,2.5) -- (49.25,2.75) -- cycle
+    (49.25,3.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (48.5,4) -- (48.75,3.75) -- (49,3.5) -- (49.25,3.75) -- cycle
+    (49.25,6.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] -- (49,7.5) -- (48.75,7.25) -- (48.5,7) -- (48.75,6.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
+    (49.25,7.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (48.5,8) -- (48.75,7.75) -- (49,7.5) -- (49.25,7.75) -- cycle;
   % H.bold, rule channels: 5 face(s) larger than one square
   \fill[kolam face]
     (51,0) rectangle (52,1)
@@ -576,10 +585,11 @@
     (72.25,6.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (71.5,7) -- (71.75,6.75) -- (72,6.5) -- (72.25,6.75) -- cycle;
   % S.bold, rule channels: 5 face(s) larger than one square
   \fill[kolam face]
+    (74,0) rectangle (75,1)
+    (74,4) rectangle (75,5)
     (74,5) rectangle (75,6)
     (74,6) rectangle (75,7)
     (75,0) rectangle (76,1)
-    (75,4) rectangle (76,5)
     (76,0) rectangle (77,1)
     (76,4) rectangle (77,5)
     (76,7) rectangle (77,8)
@@ -589,21 +599,26 @@
     (78,4) rectangle (79,5)
     (78,7) rectangle (79,8)
     (79,1) rectangle (80,2)
-    (79,2) rectangle (80,3);
+    (79,2) rectangle (80,3)
+    (79,3) rectangle (80,4)
+    (79,7) rectangle (80,8);
   \fill[kolampaper]
-    (74.25,4.75) -- (74.5,5) -- (74.25,5.25) -- (74,5.5) -- (73.75,5.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (74,4.5) -- (74.25,4.75) -- cycle
+    (74.25,-0.25) -- (74.5,0) -- (74.25,0.25) -- (74,0.5) -- (73.75,0.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
+    (74.25,0.75) -- (74.5,1) -- (74.25,1.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (74,0.5) -- (74.25,0.75) -- cycle
+    (74.25,3.75) -- (74.5,4) -- (74.25,4.25) -- (74,4.5) -- (73.75,4.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
+    (74.25,4.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] -- (74,5.5) -- (73.75,5.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (74,4.5) -- (74.25,4.75) -- cycle
     (74.25,5.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] -- (74,6.5) -- (73.75,6.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (74,5.5) -- (74.25,5.75) -- cycle
     (74.25,6.75) -- (74.5,7) -- (74.25,7.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (74,6.5) -- (74.25,6.75) -- cycle
-    (75.25,-0.25) -- (75.5,0) -- (75.25,0.25) -- (75,0.5) -- (74.75,0.25) -- (74.5,0) -- (74.75,-0.25) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
-    (75.25,0.75) -- (75.5,1) -- (75.25,1.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (74.5,1) -- (74.75,0.75) -- (75,0.5) -- (75.25,0.75) -- cycle
+    (75.25,-0.25) -- (75.5,0) -- (75.25,0.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (74.5,0) -- (74.75,-0.25) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
+    (75.25,0.75) -- (75.5,1) -- (75.25,1.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (74.5,1) -- (74.75,0.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
     (75.25,3.75) -- (75.5,4) -- (75.25,4.25) -- (75,4.5) -- (74.75,4.25) -- (74.5,4) -- (74.75,3.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
-    (75.25,4.75) -- (75.5,5) -- (75.25,5.25) -- (75,5.5) -- (74.75,5.25) -- (74.5,5) -- (74.75,4.75) -- (75,4.5) -- (75.25,4.75) -- cycle
+    (75.25,4.75) -- (75.5,5) -- (75.25,5.25) -- (75,5.5) -- (74.75,5.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (75,4.5) -- (75.25,4.75) -- cycle
     (75.25,5.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] -- (75,6.5) -- (74.75,6.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (75,5.5) -- (75.25,5.75) -- cycle
     (75.25,6.75) -- (75.5,7) -- (75.25,7.25) -- (75,7.5) -- (74.75,7.25) -- (74.5,7) -- (74.75,6.75) -- (75,6.5) -- (75.25,6.75) -- cycle
     (76.25,-0.25) -- (76.5,0) -- (76.25,0.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (75.5,0) -- (75.75,-0.25) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
     (76.25,0.75) -- (76.5,1) -- (76.25,1.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (75.5,1) -- (75.75,0.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
-    (76.25,3.75) -- (76.5,4) -- (76.25,4.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (75.5,4) -- (75.75,3.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
-    (76.25,4.75) -- (76.5,5) -- (76.25,5.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (75.5,5) -- (75.75,4.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
+    (76.25,3.75) -- (76.5,4) -- (76.25,4.25) -- (76,4.5) -- (75.75,4.25) -- (75.5,4) -- (75.75,3.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
+    (76.25,4.75) -- (76.5,5) -- (76.25,5.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (75.5,5) -- (75.75,4.75) -- (76,4.5) -- (76.25,4.75) -- cycle
     (76.25,6.75) -- (76.5,7) -- (76.25,7.25) -- (76,7.5) -- (75.75,7.25) -- (75.5,7) -- (75.75,6.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
     (76.25,7.75) -- (76.5,8) -- (76.25,8.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (75.5,8) -- (75.75,7.75) -- (76,7.5) -- (76.25,7.75) -- cycle
     (77.25,-0.25) -- (77.5,0) -- (77.25,0.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (76.5,0) -- (76.75,-0.25) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
@@ -620,14 +635,17 @@
     (78.25,7.75) -- (78.5,8) -- (78.25,8.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (77.5,8) -- (77.75,7.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
     (79.25,0.75) -- (79.5,1) -- (79.25,1.25) -- (79,1.5) -- (78.75,1.25) -- (78.5,1) -- (78.75,0.75) -- (79,0.5) -- (79.25,0.75) -- cycle
     (79.25,1.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] -- (79,2.5) -- (78.75,2.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (79,1.5) -- (79.25,1.75) -- cycle
-    (79.25,2.75) -- (79.5,3) -- (79.25,3.25) -- (79,3.5) -- (78.75,3.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (79,2.5) -- (79.25,2.75) -- cycle
+    (79.25,2.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] -- (79,3.5) -- (78.75,3.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (79,2.5) -- (79.25,2.75) -- cycle
     (79.25,3.75) -- (79.5,4) -- (79.25,4.25) -- (79,4.5) -- (78.75,4.25) -- (78.5,4) -- (78.75,3.75) -- (79,3.5) -- (79.25,3.75) -- cycle
-    (79.25,4.75) -- (79.5,5) -- (79.25,5.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (78.5,5) -- (78.75,4.75) -- (79,4.5) -- (79.25,4.75) -- cycle
-    (79.25,6.75) -- (79.5,7) -- (79.25,7.25) -- (79,7.5) -- (78.75,7.25) -- (78.5,7) -- (78.75,6.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
-    (79.25,7.75) -- (79.5,8) -- (79.25,8.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (78.5,8) -- (78.75,7.75) -- (79,7.5) -- (79.25,7.75) -- cycle
+    (79.25,4.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (78.5,5) -- (78.75,4.75) -- (79,4.5) -- (79.25,4.75) -- cycle
+    (79.25,6.75) -- (79.5,7) -- (79.25,7.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (78.5,7) -- (78.75,6.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
+    (79.25,7.75) -- (79.5,8) -- (79.25,8.25) arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (78.5,8) -- (78.75,7.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
     (80.25,0.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] -- (80,1.5) -- (79.75,1.25) -- (79.5,1) -- (79.75,0.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
     (80.25,1.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] -- (80,2.5) -- (79.75,2.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (80,1.5) -- (80.25,1.75) -- cycle
-    (80.25,2.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] -- (80,3.5) -- (79.75,3.25) -- (79.5,3) -- (79.75,2.75) -- (80,2.5) -- (80.25,2.75) -- cycle;
+    (80.25,2.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] -- (80,3.5) -- (79.75,3.25) arc[start angle=135,end angle=225,radius=\KolamExactRadius cm] -- (80,2.5) -- (80.25,2.75) -- cycle
+    (80.25,3.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (79.5,4) -- (79.75,3.75) -- (80,3.5) -- (80.25,3.75) -- cycle
+    (80.25,6.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] -- (80,7.5) -- (79.75,7.25) -- (79.5,7) -- (79.75,6.75) arc[start angle=225,end angle=315,radius=\KolamExactRadius cm] -- cycle
+    (80.25,7.75) arc[start angle=-45,end angle=45,radius=\KolamExactRadius cm] arc[start angle=45,end angle=135,radius=\KolamExactRadius cm] -- (79.5,8) -- (79.75,7.75) -- (80,7.5) -- (80.25,7.75) -- cycle;
   % H.bold, rule channels: 5 face(s) larger than one square
   \fill[kolam face]
     (82,0) rectangle (83,1)
@@ -1286,7 +1304,7 @@
     \KolamOpenGate{41}{3}{41}{4}
     \KolamOpenGate{41}{4}{41}{5}
     \KolamOpenGate{41}{5}{41}{6}
-    % S.bold, rule channels: 46 pulli, 57 open gates, 3 stroke(s)
+    % S.bold, rule channels: 45 pulli, 52 open gates, 3 stroke(s)
     \KolamPulli{44}{8}
     \KolamPulli{45}{8}
     \KolamPulli{46}{8}
@@ -1308,7 +1326,6 @@
     \KolamPulli{46}{5}
     \KolamPulli{47}{5}
     \KolamPulli{48}{5}
-    \KolamPulli{49}{5}
     \KolamPulli{43}{4}
     \KolamPulli{44}{4}
     \KolamPulli{45}{4}
@@ -1339,10 +1356,8 @@
     \KolamOpenGate{43}{4}{43}{5}
     \KolamOpenGate{43}{4}{44}{4}
     \KolamOpenGate{43}{5}{43}{6}
-    \KolamOpenGate{43}{5}{44}{5}
     \KolamOpenGate{43}{6}{43}{7}
     \KolamOpenGate{43}{7}{44}{7}
-    \KolamOpenGate{44}{0}{44}{1}
     \KolamOpenGate{44}{0}{45}{0}
     \KolamOpenGate{44}{1}{45}{1}
     \KolamOpenGate{44}{4}{44}{5}
@@ -1355,6 +1370,7 @@
     \KolamOpenGate{44}{8}{45}{8}
     \KolamOpenGate{45}{0}{46}{0}
     \KolamOpenGate{45}{1}{46}{1}
+    \KolamOpenGate{45}{4}{45}{5}
     \KolamOpenGate{45}{4}{46}{4}
     \KolamOpenGate{45}{5}{46}{5}
     \KolamOpenGate{45}{7}{45}{8}
@@ -1378,17 +1394,13 @@
     \KolamOpenGate{48}{1}{49}{1}
     \KolamOpenGate{48}{2}{48}{3}
     \KolamOpenGate{48}{3}{48}{4}
-    \KolamOpenGate{48}{3}{49}{3}
     \KolamOpenGate{48}{4}{48}{5}
     \KolamOpenGate{48}{4}{49}{4}
-    \KolamOpenGate{48}{5}{49}{5}
-    \KolamOpenGate{48}{7}{48}{8}
     \KolamOpenGate{48}{7}{49}{7}
     \KolamOpenGate{48}{8}{49}{8}
     \KolamOpenGate{49}{1}{49}{2}
     \KolamOpenGate{49}{2}{49}{3}
     \KolamOpenGate{49}{3}{49}{4}
-    \KolamOpenGate{49}{4}{49}{5}
     \KolamOpenGate{49}{7}{49}{8}
     % H.bold, rule channels: 42 pulli, 50 open gates, 2 stroke(s)
     \KolamPulli{51}{8}
@@ -1672,7 +1684,7 @@
     \KolamOpenGate{72}{4}{72}{5}
     \KolamOpenGate{72}{5}{72}{6}
     \KolamOpenGate{72}{6}{72}{7}
-    % S.bold, rule channels: 46 pulli, 57 open gates, 3 stroke(s)
+    % S.bold, rule channels: 45 pulli, 52 open gates, 3 stroke(s)
     \KolamPulli{75}{8}
     \KolamPulli{76}{8}
     \KolamPulli{77}{8}
@@ -1694,7 +1706,6 @@
     \KolamPulli{77}{5}
     \KolamPulli{78}{5}
     \KolamPulli{79}{5}
-    \KolamPulli{80}{5}
     \KolamPulli{74}{4}
     \KolamPulli{75}{4}
     \KolamPulli{76}{4}
@@ -1725,10 +1736,8 @@
     \KolamOpenGate{74}{4}{74}{5}
     \KolamOpenGate{74}{4}{75}{4}
     \KolamOpenGate{74}{5}{74}{6}
-    \KolamOpenGate{74}{5}{75}{5}
     \KolamOpenGate{74}{6}{74}{7}
     \KolamOpenGate{74}{7}{75}{7}
-    \KolamOpenGate{75}{0}{75}{1}
     \KolamOpenGate{75}{0}{76}{0}
     \KolamOpenGate{75}{1}{76}{1}
     \KolamOpenGate{75}{4}{75}{5}
@@ -1741,6 +1750,7 @@
     \KolamOpenGate{75}{8}{76}{8}
     \KolamOpenGate{76}{0}{77}{0}
     \KolamOpenGate{76}{1}{77}{1}
+    \KolamOpenGate{76}{4}{76}{5}
     \KolamOpenGate{76}{4}{77}{4}
     \KolamOpenGate{76}{5}{77}{5}
     \KolamOpenGate{76}{7}{76}{8}
@@ -1764,17 +1774,13 @@
     \KolamOpenGate{79}{1}{80}{1}
     \KolamOpenGate{79}{2}{79}{3}
     \KolamOpenGate{79}{3}{79}{4}
-    \KolamOpenGate{79}{3}{80}{3}
     \KolamOpenGate{79}{4}{79}{5}
     \KolamOpenGate{79}{4}{80}{4}
-    \KolamOpenGate{79}{5}{80}{5}
-    \KolamOpenGate{79}{7}{79}{8}
     \KolamOpenGate{79}{7}{80}{7}
     \KolamOpenGate{79}{8}{80}{8}
     \KolamOpenGate{80}{1}{80}{2}
     \KolamOpenGate{80}{2}{80}{3}
     \KolamOpenGate{80}{3}{80}{4}
-    \KolamOpenGate{80}{4}{80}{5}
     \KolamOpenGate{80}{7}{80}{8}
     % H.bold, rule channels: 42 pulli, 50 open gates, 2 stroke(s)
     \KolamPulli{82}{8}

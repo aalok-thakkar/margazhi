@@ -83,7 +83,7 @@ GLYPHS = {
     "S.bold": [".######",
                "#######",
                "##.....",
-               "#######",
+               "######.",
                "#######",
                ".....##",
                ".....##",
@@ -454,9 +454,9 @@ CHANNELS = {
     "K.bold": [[(0, 6), (0, 7)], [(0, 3), (0, 4)], [(0, 0), (0, 1)],
                [(4, 7), (5, 7)], [(3, 5), (4, 5)],
                [(3, 2), (4, 2)], [(4, 0), (5, 0)]],
-    "S.bold": [[(2, 7), (3, 7), (4, 7)], [(0, 5), (0, 6)],
-               [(1, 4), (2, 4), (3, 4), (4, 4)],
-               [(5, 1), (5, 2)], [(1, 0), (2, 0), (3, 0)]],
+    "S.bold": [[(2, 7), (3, 7), (4, 7), (5, 7)], [(0, 4), (0, 5), (0, 6)],
+               [(2, 4), (3, 4), (4, 4)],
+               [(5, 1), (5, 2), (5, 3)], [(0, 0), (1, 0), (2, 0), (3, 0)]],
     "M.bold": [[(1, 7), (2, 7), (3, 7)], [(5, 7), (6, 7), (7, 7)],
                [(0, 4), (0, 5), (0, 6)], [(0, 0), (0, 1), (0, 2)],
                [(4, 4), (4, 5), (4, 6)], [(4, 0), (4, 1), (4, 2)],
@@ -488,7 +488,7 @@ CHANNELS = {
                [(5, 5), (5, 6), (5, 7)], [(5, 0), (5, 1), (5, 2)],
                [(1, 3), (2, 3), (3, 3), (4, 3)]],
     "U.bold": [[(0, 5), (0, 6), (0, 7)], [(0, 1), (0, 2), (0, 3)],
-               [(5, 6), (5, 7)], [(5, 2), (5, 3), (5, 4)],
+               [(5, 5), (5, 6), (5, 7)], [(5, 1), (5, 2), (5, 3)],
                [(1, 0), (2, 0), (3, 0), (4, 0)]],
     "D.bold": [[(1, 7), (2, 7), (3, 7)],
                [(0, 4), (0, 5), (0, 6)], [(0, 1), (0, 2)],
@@ -585,7 +585,10 @@ NOTES = {
               "redrawn with thinner, steeper arms (v1 of ten alternatives), and "
               "each arm got 2-cell red pieces.",
     "S.bold": "The middle bar is one row above centre, as in "
-              "the other bold letters with a middle stroke.",
+              "the other bold letters with a middle stroke. Later the middle bar's "
+              "top-right corner was rounded, and the red was set to 4 cells on the "
+              "top and bottom bars (running to their ends, as in C), 3 on each side "
+              "and 3 in the centre.",
     "M.bold": "Three stems under a top bar (v10 of ten "
               "alternatives). Each stem has two 3-cell pieces; the bar has a "
               "3-cell piece on each side of the middle stem.",
@@ -613,8 +616,9 @@ NOTES = {
     "H.bold": "A's legs and crossbar with straight stems. "
               "Each stem has a 3-cell piece above and below the crossbar, which "
               "is one 4-cell piece.",
-    "U.bold": "O with the top removed. As in O, the sides "
-              "differ: the left is 3 over 3 and the right is 2 over 3.",
+    "U.bold": "O with the top removed. The sides were first "
+              "offset as in O; since U is mirror symmetric, both sides are now "
+              "3 over 3, as in H.",
     "D.bold": "The first D was O with square left corners and "
               "was too close to O, so the right side steps in at the top and "
               "bottom. Red: 3 on each bar, 3 over 2 on the stem, 4 down the right.",

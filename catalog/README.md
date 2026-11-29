@@ -908,7 +908,7 @@ Red segments (cells named by their lower-left pulli, origin at the bottom-left p
 
 Bold, 7 by 9; gate rule: gates between channel cells closed.
 
-The middle bar is one row above centre, as in the other bold letters with a middle stroke.
+The middle bar is one row above centre, as in the other bold letters with a middle stroke. Later the middle bar's top-right corner was rounded, and the red was set to 4 cells on the top and bottom bars (running to their ends, as in C), 3 on each side and 3 in the centre.
 
 Bitmap (`#` is a pulli, top row first):
 
@@ -916,7 +916,7 @@ Bitmap (`#` is a pulli, top row first):
 .######
 #######
 ##.....
-#######
+######.
 #######
 .....##
 .....##
@@ -926,11 +926,11 @@ Bitmap (`#` is a pulli, top row first):
 
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
-- 3 cells: (2,7) (3,7) (4,7)
-- 2 cells: (0,5) (0,6)
-- 4 cells: (1,4) (2,4) (3,4) (4,4)
-- 2 cells: (5,1) (5,2)
-- 3 cells: (1,0) (2,0) (3,0)
+- 4 cells: (2,7) (3,7) (4,7) (5,7)
+- 3 cells: (0,4) (0,5) (0,6)
+- 3 cells: (2,4) (3,4) (4,4)
+- 3 cells: (5,1) (5,2) (5,3)
+- 4 cells: (0,0) (1,0) (2,0) (3,0)
 
 ## T.bold
 
@@ -967,7 +967,7 @@ Red segments (cells named by their lower-left pulli, origin at the bottom-left p
 
 Bold, 7 by 9; gate rule: gates between channel cells closed.
 
-O with the top removed. As in O, the sides differ: the left is 3 over 3 and the right is 2 over 3.
+O with the top removed. The sides were first offset as in O; since U is mirror symmetric, both sides are now 3 over 3, as in H.
 
 Bitmap (`#` is a pulli, top row first):
 
@@ -987,8 +987,8 @@ Red segments (cells named by their lower-left pulli, origin at the bottom-left p
 
 - 3 cells: (0,5) (0,6) (0,7)
 - 3 cells: (0,1) (0,2) (0,3)
-- 2 cells: (5,6) (5,7)
-- 3 cells: (5,2) (5,3) (5,4)
+- 3 cells: (5,5) (5,6) (5,7)
+- 3 cells: (5,1) (5,2) (5,3)
 - 4 cells: (1,0) (2,0) (3,0) (4,0)
 
 ## V.bold

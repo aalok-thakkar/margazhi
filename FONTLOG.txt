@@ -22,6 +22,10 @@ to build the fonts.
 ChangeLog
 ---------
 
+2026-11-29 (Aalok Thakkar) Margazhi Version 1.101
+- S redrawn (rounded middle corner, longer red pieces); U given matching red
+  on both sides.
+
 2026-11-29 (Aalok Thakkar) Margazhi Version 1.100
 - Colour families Margazhi Color and Margazhi Color Light (COLR/CPAL), Regular
   and Bold. Kerning for sixteen letter pairs. Plain outlines unchanged.

@@ -26,7 +26,7 @@ channel, and every closed channel of two or more cells is filled.
 - **Kerning** for sixteen pairs such as LT, TA and FJ, in every case
   combination.
 
-Version 1.100. The font has A–Z, a–z, the twelve designs and the space; it has
+Version 1.101. The font has A–Z, a–z, the twelve designs and the space; it has
 no digits or punctuation as such.
 
 **Download:** the latest zip is on the
