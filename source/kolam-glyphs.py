@@ -1098,7 +1098,7 @@ STY_HEAD = r"""%% margazhi.sty: the Margazhi kolam letters drawn with kolam-tikz
 %%   line width=<length>  any strand width, measured before scaling to height
 %% The ground is left transparent.
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{margazhi}[2026/11/28 v1.000 Margazhi kolam letters drawn with kolam-tikz]
+\ProvidesPackage{margazhi}[2026/11/29 v1.101 Margazhi kolam letters drawn with kolam-tikz]
 \RequirePackage{kolam-tikz}
 \RequirePackage{graphicx}
 \definecolor{margazhired}{HTML}{A43C0E}
