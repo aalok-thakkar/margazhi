@@ -52,8 +52,10 @@ GLYPHS = {
                "#######",
                "##...##",
                "##...##",
+               "##...##",
                "##...##"],
     "L.bold": ["##....",
+               "##....",
                "##....",
                "##....",
                "##....",
@@ -69,6 +71,7 @@ GLYPHS = {
                "##...##",
                "##...##",
                "##...##",
+               "##...##",
                "#######",
                ".#####."],
     "K.bold": ["##..###",
@@ -76,12 +79,14 @@ GLYPHS = {
                "##.###.",
                "##.###.",
                "#####..",
+               "#####..",
                "##.###.",
                "##.###.",
                "##..###",
                "##..###"],
     "S.bold": [".######",
                "#######",
+               "##.....",
                "##.....",
                "######.",
                "#######",
@@ -97,8 +102,10 @@ GLYPHS = {
                "##..##..##",
                "##..##..##",
                "##..##..##",
+               "##..##..##",
                "##..##..##"],
     "Y.bold": ["##....##",
+               "##....##",
                "##....##",
                "##....##",
                ".##..##.",
@@ -113,6 +120,7 @@ GLYPHS = {
                "##.##.##",
                "##.##.##",
                "##.##.##",
+               "##.##.##",
                "##..####",
                "##..####",
                "##..###."],
@@ -120,6 +128,7 @@ GLYPHS = {
                "##....##",
                "##....##",
                "##....##",
+               ".##..##.",
                ".##..##.",
                ".##..##.",
                ".##..##.",
@@ -132,10 +141,12 @@ GLYPHS = {
                "..##..",
                "..##..",
                "..##..",
+               "..##..",
                "######",
                "######"],
     "E.bold": ["######",
                "######",
+               "##....",
                "##....",
                "#####.",
                "#####.",
@@ -150,6 +161,7 @@ GLYPHS = {
                "##....",
                "##....",
                "##....",
+               "##....",
                "######",
                ".#####"],
     "R.bold": ["######.",
@@ -159,10 +171,12 @@ GLYPHS = {
                "#######",
                "######.",
                "##.###.",
+               "##.###.",
                "##..###",
                "##..###"],
     "B.bold": ["######.",
                "#######",
+               "##...##",
                "##...##",
                "######.",
                "#######",
@@ -178,8 +192,10 @@ GLYPHS = {
                "#######",
                "##...##",
                "##...##",
+               "##...##",
                "##...##"],
     "U.bold": ["##...##",
+               "##...##",
                "##...##",
                "##...##",
                "##...##",
@@ -194,6 +210,7 @@ GLYPHS = {
                "##...##",
                "##...##",
                "##...##",
+               "##...##",
                "##..###",
                "######.",
                "#####.."],
@@ -203,6 +220,7 @@ GLYPHS = {
                "##.....",
                "##.###.",
                "##.####",
+               "##...##",
                "##...##",
                "#######",
                ".#####."],
@@ -214,9 +232,11 @@ GLYPHS = {
                "#####.",
                "##....",
                "##....",
+               "##....",
                "##...."],
     "T.bold": ["########",
                "########",
+               "...##...",
                "...##...",
                "...##...",
                "...##...",
@@ -231,6 +251,7 @@ GLYPHS = {
                "##..##..##",
                "##..##..##",
                "##..##..##",
+               "##..##..##",
                "##########",
                ".########."],
     "X.bold": ["##...##",
@@ -238,11 +259,13 @@ GLYPHS = {
                "##...##",
                ".##.##.",
                "..###..",
+               "..###..",
                ".##.##.",
                "##...##",
                "##...##",
                "##...##"],
     "J.bold": ["....##",
+               "....##",
                "....##",
                "....##",
                "....##",
@@ -256,12 +279,14 @@ GLYPHS = {
                "....####",
                "...####.",
                "..####..",
+               "..####..",
                ".####...",
                "####....",
                "########",
                "########"],
     "F.bold": ["######",
                "######",
+               "##....",
                "##....",
                "#####.",
                "#####.",
@@ -271,6 +296,7 @@ GLYPHS = {
                "##...."],
     "Q.bold": [".#####..",
                "#######.",
+               "##...##.",
                "##...##.",
                "##...##.",
                "##...##.",
@@ -388,32 +414,32 @@ GLYPHS = {
                  "..#.."],
 }
 DESCRIPTIONS = {
-    "A.bold": "bold, 7 by 9",
-    "L.bold": "bold, 6 by 9",
-    "O.bold": "bold, 7 by 9",
-    "K.bold": "bold, 7 by 9",
-    "S.bold": "bold, 7 by 9",
-    "M.bold": "bold, 10 by 9",
-    "Y.bold": "bold, 8 by 9",
-    "N.bold": "bold, 8 by 9",
-    "V.bold": "bold, 8 by 9",
-    "I.bold": "bold, 6 by 9",
-    "E.bold": "bold, 6 by 9",
-    "C.bold": "bold, 6 by 9",
-    "R.bold": "bold, 7 by 9",
-    "B.bold": "bold, 7 by 9",
-    "H.bold": "bold, 7 by 9",
-    "U.bold": "bold, 7 by 9",
-    "D.bold": "bold, 7 by 9",
-    "G.bold": "bold, 7 by 9",
-    "P.bold": "bold, 6 by 9",
-    "T.bold": "bold, 8 by 9",
-    "W.bold": "bold, 10 by 9",
-    "X.bold": "bold, 7 by 9",
-    "J.bold": "bold, 6 by 9",
-    "Z.bold": "bold, 8 by 9",
-    "F.bold": "bold, 6 by 9",
-    "Q.bold": "bold, 8 by 9",
+    "A.bold": "bold, 7 by 10",
+    "L.bold": "bold, 6 by 10",
+    "O.bold": "bold, 7 by 10",
+    "K.bold": "bold, 7 by 10",
+    "S.bold": "bold, 7 by 10",
+    "M.bold": "bold, 10 by 10",
+    "Y.bold": "bold, 8 by 10",
+    "N.bold": "bold, 8 by 10",
+    "V.bold": "bold, 8 by 10",
+    "I.bold": "bold, 6 by 10",
+    "E.bold": "bold, 6 by 10",
+    "C.bold": "bold, 6 by 10",
+    "R.bold": "bold, 7 by 10",
+    "B.bold": "bold, 7 by 10",
+    "H.bold": "bold, 7 by 10",
+    "U.bold": "bold, 7 by 10",
+    "D.bold": "bold, 7 by 10",
+    "G.bold": "bold, 7 by 10",
+    "P.bold": "bold, 6 by 10",
+    "T.bold": "bold, 8 by 10",
+    "W.bold": "bold, 10 by 10",
+    "X.bold": "bold, 7 by 10",
+    "J.bold": "bold, 6 by 10",
+    "Z.bold": "bold, 8 by 10",
+    "F.bold": "bold, 6 by 10",
+    "Q.bold": "bold, 8 by 10",
     "D01.bold": "design, small square 5 by 5",
     "D02.bold": "design, small diamond 5 by 5",
     "D03.bold": "design, twin diamonds 9 by 5",
@@ -432,7 +458,7 @@ DESCRIPTIONS = {
 # is an enclosed face.
 FIXED_OPEN = {
     "A.bold": [((0, 0), (1, 0)), ((5, 0), (6, 0))],
-    "L.bold": [((0, 8), (1, 8)), ((5, 0), (5, 1))],
+    "L.bold": [((0, 9), (1, 9)), ((5, 0), (5, 1))],
     "O.bold": [],
 }
 # Red segments for the channels rule.  Each segment is a list of unit cells,
@@ -441,85 +467,32 @@ FIXED_OPEN = {
 # other gate is open, so cells outside the segments become one-square faces,
 # which separate neighbouring segments.  Segments are 2 to 4 cells long.
 CHANNELS = {
-    "A.bold": [[(2, 7), (3, 7)],
-               [(0, 4), (0, 5)], [(5, 4), (5, 5)],
-               [(1, 3), (2, 3), (3, 3), (4, 3)],
-               [(0, 0), (0, 1), (0, 2)], [(5, 0), (5, 1), (5, 2)]],
-    "L.bold": [[(0, 5), (0, 6), (0, 7)], [(0, 1), (0, 2), (0, 3)],
-               [(1, 0), (2, 0), (3, 0), (4, 0)]],
-    "O.bold": [[(1, 7), (2, 7), (3, 7), (4, 7)],
-               [(0, 4), (0, 5), (0, 6)], [(0, 1), (0, 2)],
-               [(5, 5), (5, 6)], [(5, 1), (5, 2), (5, 3)],
-               [(1, 0), (2, 0), (3, 0), (4, 0)]],
-    "K.bold": [[(0, 6), (0, 7)], [(0, 3), (0, 4)], [(0, 0), (0, 1)],
-               [(4, 7), (5, 7)], [(3, 5), (4, 5)],
-               [(3, 2), (4, 2)], [(4, 0), (5, 0)]],
-    "S.bold": [[(2, 7), (3, 7), (4, 7), (5, 7)], [(0, 4), (0, 5), (0, 6)],
-               [(2, 4), (3, 4), (4, 4)],
-               [(5, 1), (5, 2), (5, 3)], [(0, 0), (1, 0), (2, 0), (3, 0)]],
-    "M.bold": [[(1, 7), (2, 7), (3, 7)], [(5, 7), (6, 7), (7, 7)],
-               [(0, 4), (0, 5), (0, 6)], [(0, 0), (0, 1), (0, 2)],
-               [(4, 4), (4, 5), (4, 6)], [(4, 0), (4, 1), (4, 2)],
-               [(8, 4), (8, 5), (8, 6)], [(8, 0), (8, 1), (8, 2)]],
-    "Y.bold": [[(0, 6), (0, 7)], [(6, 6), (6, 7)],
-               [(3, 0), (3, 1), (3, 2), (3, 3)]],
-    "N.bold": [[(0, 0), (0, 1), (0, 2)], [(0, 4), (0, 5), (0, 6)],
-               [(1, 7), (2, 7)], [(3, 3), (3, 4), (3, 5)],
-               [(6, 5), (6, 6), (6, 7)], [(6, 1), (6, 2), (6, 3)],
-               [(4, 0), (5, 0)]],
-    "V.bold": [[(0, 5), (0, 6), (0, 7)], [(1, 2), (1, 3)],
-               [(6, 5), (6, 6), (6, 7)], [(5, 2), (5, 3)]],
-    "I.bold": [[(0, 7), (1, 7)], [(3, 7), (4, 7)],
-               [(2, 2), (2, 3), (2, 4), (2, 5)],
-               [(0, 0), (1, 0)], [(3, 0), (4, 0)]],
-    "E.bold": [[(0, 5), (0, 6), (0, 7)], [(2, 7), (3, 7), (4, 7)],
-               [(1, 4), (2, 4), (3, 4)],
-               [(0, 1), (0, 2), (0, 3)], [(1, 0), (2, 0), (3, 0), (4, 0)]],
-    "C.bold": [[(1, 7), (2, 7), (3, 7), (4, 7)],
-               [(0, 4), (0, 5), (0, 6)], [(0, 1), (0, 2)],
-               [(1, 0), (2, 0), (3, 0), (4, 0)]],
-    "R.bold": [[(0, 4), (0, 5), (0, 6)], [(0, 0), (0, 1), (0, 2)],
-               [(1, 7), (2, 7), (3, 7)], [(5, 4), (5, 5), (5, 6)],
-               [(1, 3), (2, 3)], [(3, 2), (4, 2)], [(4, 0), (5, 0)]],
-    "B.bold": [[(0, 5), (0, 6), (0, 7)], [(0, 1), (0, 2), (0, 3)],
-               [(2, 7), (3, 7), (4, 7)], [(1, 4), (2, 4), (3, 4)],
-               [(5, 1), (5, 2), (5, 3)], [(1, 0), (2, 0), (3, 0)]],
-    "H.bold": [[(0, 5), (0, 6), (0, 7)], [(0, 0), (0, 1), (0, 2)],
-               [(5, 5), (5, 6), (5, 7)], [(5, 0), (5, 1), (5, 2)],
-               [(1, 3), (2, 3), (3, 3), (4, 3)]],
-    "U.bold": [[(0, 5), (0, 6), (0, 7)], [(0, 1), (0, 2), (0, 3)],
-               [(5, 5), (5, 6), (5, 7)], [(5, 1), (5, 2), (5, 3)],
-               [(1, 0), (2, 0), (3, 0), (4, 0)]],
-    "D.bold": [[(1, 7), (2, 7), (3, 7)],
-               [(0, 4), (0, 5), (0, 6)], [(0, 1), (0, 2)],
-               [(5, 2), (5, 3), (5, 4), (5, 5)],
-               [(1, 0), (2, 0), (3, 0)]],
-    "G.bold": [[(1, 7), (2, 7), (3, 7), (4, 7)],
-               [(0, 4), (0, 5), (0, 6)], [(0, 1), (0, 2)],
-               [(3, 3), (4, 3)], [(5, 1), (5, 2)],
-               [(1, 0), (2, 0), (3, 0), (4, 0)]],
-    "P.bold": [[(0, 4), (0, 5), (0, 6)], [(0, 0), (0, 1), (0, 2)],
-               [(1, 7), (2, 7), (3, 7)], [(4, 4), (4, 5), (4, 6)],
-               [(1, 3), (2, 3), (3, 3)]],
-    "T.bold": [[(0, 7), (1, 7), (2, 7)], [(4, 7), (5, 7), (6, 7)],
-               [(3, 3), (3, 4), (3, 5)], [(3, 0), (3, 1)]],
-    "W.bold": [[(1, 0), (2, 0), (3, 0)], [(5, 0), (6, 0), (7, 0)],
-               [(0, 1), (0, 2), (0, 3)], [(0, 5), (0, 6), (0, 7)],
-               [(4, 1), (4, 2), (4, 3)], [(4, 5), (4, 6), (4, 7)],
-               [(8, 1), (8, 2), (8, 3)], [(8, 5), (8, 6), (8, 7)]],
-    "X.bold": [[(0, 6), (0, 7)], [(5, 6), (5, 7)],
-               [(0, 0), (0, 1)], [(5, 0), (5, 1)]],
-    "J.bold": [[(4, 5), (4, 6), (4, 7)], [(4, 1), (4, 2), (4, 3)],
-               [(1, 0), (2, 0), (3, 0)], [(0, 1), (0, 2)]],
-    "Z.bold": [[(0, 7), (1, 7), (2, 7), (3, 7)], [(5, 7), (6, 7), (6, 6)],
-               [(4, 5), (4, 4), (3, 4), (3, 3), (2, 3), (2, 2)],
-               [(3, 0), (4, 0), (5, 0), (6, 0)], [(0, 1), (0, 0), (1, 0)]],
-    "F.bold": [[(0, 5), (0, 6), (0, 7)], [(2, 7), (3, 7), (4, 7)],
-               [(1, 4), (2, 4), (3, 4)], [(0, 0), (0, 1), (0, 2)]],
-    "Q.bold": [[(1, 7), (2, 7), (3, 7), (4, 7)],
-               [(0, 4), (0, 5), (0, 6)], [(0, 1), (0, 2)],
-               [(5, 4), (5, 5), (5, 6)], [(5, 2), (5, 1), (5, 0), (6, 0)],
-               [(1, 0), (2, 0), (3, 0)]],
+    "A.bold": [[(2, 8), (3, 8)], [(0, 5), (0, 6)], [(5, 5), (5, 6)], [(1, 4), (2, 4), (3, 4), (4, 4)], [(0, 0), (0, 1), (0, 2)], [(5, 0), (5, 1), (5, 2)]],
+    "L.bold": [[(0, 5), (0, 6), (0, 7), (0, 8)], [(0, 1), (0, 2), (0, 3)], [(1, 0), (2, 0), (3, 0), (4, 0)]],
+    "O.bold": [[(1, 8), (2, 8), (3, 8), (4, 8)], [(0, 5), (0, 6), (0, 7)], [(0, 1), (0, 2), (0, 3)], [(5, 5), (5, 6), (5, 7)], [(5, 1), (5, 2), (5, 3)], [(1, 0), (2, 0), (3, 0), (4, 0)]],
+    "K.bold": [[(0, 7), (0, 8)], [(0, 3), (0, 4), (0, 5)], [(0, 0), (0, 1)], [(4, 8), (5, 8)], [(3, 6), (4, 6)], [(3, 2), (4, 2)], [(4, 0), (5, 0)]],
+    "S.bold": [[(2, 8), (3, 8), (4, 8), (5, 8)], [(0, 5), (0, 6), (0, 7)], [(2, 4), (3, 4), (4, 4)], [(5, 1), (5, 2), (5, 3)], [(0, 0), (1, 0), (2, 0), (3, 0)]],
+    "M.bold": [[(1, 8), (2, 8), (3, 8)], [(5, 8), (6, 8), (7, 8)], [(0, 4), (0, 5), (0, 6), (0, 7)], [(0, 0), (0, 1), (0, 2)], [(4, 4), (4, 5), (4, 6), (4, 7)], [(4, 0), (4, 1), (4, 2)], [(8, 4), (8, 5), (8, 6), (8, 7)], [(8, 0), (8, 1), (8, 2)]],
+    "Y.bold": [[(0, 6), (0, 7), (0, 8)], [(6, 6), (6, 7), (6, 8)], [(3, 0), (3, 1), (3, 2), (3, 3)]],
+    "N.bold": [[(0, 0), (0, 1), (0, 2)], [(0, 4), (0, 5), (0, 6), (0, 7)], [(1, 8), (2, 8)], [(3, 3), (3, 4), (3, 5), (3, 6)], [(6, 6), (6, 7), (6, 8)], [(6, 1), (6, 2), (6, 3), (6, 4)], [(4, 0), (5, 0)]],
+    "V.bold": [[(0, 6), (0, 7), (0, 8)], [(1, 2), (1, 3), (1, 4)], [(6, 6), (6, 7), (6, 8)], [(5, 2), (5, 3), (5, 4)]],
+    "I.bold": [[(0, 8), (1, 8)], [(3, 8), (4, 8)], [(2, 5), (2, 6), (2, 7)], [(2, 1), (2, 2), (2, 3)], [(0, 0), (1, 0)], [(3, 0), (4, 0)]],
+    "E.bold": [[(0, 5), (0, 6), (0, 7)], [(2, 8), (3, 8), (4, 8)], [(1, 4), (2, 4), (3, 4)], [(0, 1), (0, 2), (0, 3)], [(1, 0), (2, 0), (3, 0), (4, 0)]],
+    "C.bold": [[(1, 8), (2, 8), (3, 8), (4, 8)], [(0, 5), (0, 6), (0, 7)], [(0, 1), (0, 2), (0, 3)], [(1, 0), (2, 0), (3, 0), (4, 0)]],
+    "R.bold": [[(0, 5), (0, 6), (0, 7)], [(0, 0), (0, 1), (0, 2)], [(1, 8), (2, 8), (3, 8)], [(5, 5), (5, 6), (5, 7)], [(1, 4), (2, 4)], [(3, 2), (4, 2)], [(4, 0), (5, 0)]],
+    "B.bold": [[(0, 5), (0, 6), (0, 7)], [(0, 1), (0, 2), (0, 3)], [(2, 8), (3, 8), (4, 8)], [(5, 6), (5, 7)], [(1, 4), (2, 4), (3, 4)], [(5, 1), (5, 2), (5, 3)], [(1, 0), (2, 0), (3, 0)]],
+    "H.bold": [[(0, 6), (0, 7), (0, 8)], [(0, 0), (0, 1), (0, 2)], [(5, 6), (5, 7), (5, 8)], [(5, 0), (5, 1), (5, 2)], [(1, 4), (2, 4), (3, 4), (4, 4)]],
+    "U.bold": [[(0, 5), (0, 6), (0, 7), (0, 8)], [(0, 1), (0, 2), (0, 3)], [(5, 5), (5, 6), (5, 7), (5, 8)], [(5, 1), (5, 2), (5, 3)], [(1, 0), (2, 0), (3, 0), (4, 0)]],
+    "D.bold": [[(1, 8), (2, 8), (3, 8)], [(0, 5), (0, 6), (0, 7)], [(0, 1), (0, 2), (0, 3)], [(5, 3), (5, 4), (5, 5)], [(1, 0), (2, 0), (3, 0)]],
+    "G.bold": [[(1, 8), (2, 8), (3, 8), (4, 8)], [(0, 5), (0, 6), (0, 7)], [(0, 1), (0, 2), (0, 3)], [(3, 4), (4, 4)], [(5, 1), (5, 2), (5, 3)], [(1, 0), (2, 0), (3, 0), (4, 0)]],
+    "P.bold": [[(0, 5), (0, 6), (0, 7)], [(0, 0), (0, 1), (0, 2)], [(1, 8), (2, 8), (3, 8)], [(4, 5), (4, 6), (4, 7)], [(1, 4), (2, 4), (3, 4)]],
+    "T.bold": [[(0, 8), (1, 8), (2, 8)], [(4, 8), (5, 8), (6, 8)], [(3, 4), (3, 5), (3, 6)], [(3, 0), (3, 1), (3, 2)]],
+    "W.bold": [[(1, 0), (2, 0), (3, 0)], [(5, 0), (6, 0), (7, 0)], [(0, 1), (0, 2), (0, 3), (0, 4)], [(0, 6), (0, 7), (0, 8)], [(4, 1), (4, 2), (4, 3), (4, 4)], [(4, 6), (4, 7), (4, 8)], [(8, 1), (8, 2), (8, 3), (8, 4)], [(8, 6), (8, 7), (8, 8)]],
+    "X.bold": [[(0, 7), (0, 8)], [(5, 7), (5, 8)], [(0, 0), (0, 1)], [(5, 0), (5, 1)]],
+    "J.bold": [[(4, 5), (4, 6), (4, 7), (4, 8)], [(4, 1), (4, 2), (4, 3)], [(1, 0), (2, 0), (3, 0)], [(0, 1), (0, 2)]],
+    "Z.bold": [[(0, 8), (1, 8), (2, 8), (3, 8)], [(5, 8), (6, 8), (6, 7)], [(4, 6), (4, 5), (3, 5), (3, 4), (2, 4), (2, 3)], [(3, 0), (4, 0), (5, 0), (6, 0)], [(0, 1), (0, 0), (1, 0)]],
+    "F.bold": [[(0, 5), (0, 6), (0, 7)], [(2, 8), (3, 8), (4, 8)], [(1, 4), (2, 4), (3, 4)], [(0, 0), (0, 1), (0, 2)]],
+    "Q.bold": [[(1, 8), (2, 8), (3, 8), (4, 8)], [(0, 5), (0, 6), (0, 7)], [(0, 1), (0, 2), (0, 3)], [(5, 4), (5, 5), (5, 6), (5, 7)], [(5, 2), (5, 1), (5, 0), (6, 0)], [(1, 0), (2, 0), (3, 0)]],
     "D01.bold": [[(1, 3), (2, 3), (1, 4), (2, 4)]],
     "D02.bold": [[(1, 3), (2, 3), (1, 4), (2, 4)]],
     "D03.bold": [[(1, 3), (2, 3), (1, 4), (2, 4)],
@@ -571,80 +544,73 @@ RULE_DESCRIPTIONS = {
 # How each glyph came about, for the catalog.  Words are the ones the glyph
 # was first drawn for.
 NOTES = {
-    "A.bold": "It started from the fourth gate-pattern variant "
-              "of the double-line A. One pulli was then dropped from the top so "
-              "the apex row has three pulli, and the lowest two pulli of each leg "
-              "were joined. Red: 2 cells at the apex, 2 over 3 on each leg, 4 on "
-              "the crossbar.",
-    "L.bold": "The stem is split into two 3-cell pieces, so no "
-              "piece is longer than 4. The foot is one 4-cell piece.",
-    "O.bold": "The sides are not mirror images: the left side "
-              "is 3 over 2 and the right side is 2 over 3, so the longer pieces "
-              "sit at the top left and bottom right. Top and bottom are 4 each.",
-    "K.bold": "The first K had fat arms with no red. It was "
-              "redrawn with thinner, steeper arms (v1 of ten alternatives), and "
-              "each arm got 2-cell red pieces.",
-    "S.bold": "The middle bar is one row above centre, as in "
-              "the other bold letters with a middle stroke. Later the middle bar's "
-              "top-right corner was rounded, and the red was set to 4 cells on the "
-              "top and bottom bars (running to their ends, as in C), 3 on each side "
-              "and 3 in the centre.",
-    "M.bold": "Three stems under a top bar (v10 of ten "
-              "alternatives). Each stem has two 3-cell pieces; the bar has a "
-              "3-cell piece on each side of the middle stem.",
-    "Y.bold": "The arms step in diagonally to a 2-wide stem. "
-              "Red sits at the top of each arm and along the stem.",
-    "N.bold": "Thin stepped diagonal with the top-left and "
-              "bottom-right corners cut (v8 of ten alternatives). The red is "
-              "symmetric under a half turn; the bottom-right piece is a 2-cell "
-              "bar to match the top left.",
-    "V.bold": "Y's arms continued down to a point. Red: 3 cells "
-              "at the top of each arm and 2 on each diagonal step.",
-    "I.bold": "A stem with a bar at the top and bottom. The bars "
-              "have a 2-cell piece on each side of the stem; the stem has one "
+    "A.bold": "Apex of three pulli, legs joined at the foot. The crossbar "
+              "sits on the two centre rows, as H's does, with one row of "
+              "counter above it. Red: 2 at the apex, 2 on each side above the "
+              "crossbar, 4 on the crossbar, 3 on each leg.",
+    "L.bold": "The stem is 4 over 3 and the foot is one 4-cell piece.",
+    "O.bold": "Top and bottom are 4 each and both sides are 3 over 3, so the "
+              "red is symmetric both ways.",
+    "K.bold": "Thin, steep arms that meet the stem in a joint on the two "
+              "centre rows. Red: 2, 3, 2 down the stem and 2 on each arm "
+              "segment.",
+    "S.bold": "Three bars on the two top, two centre and two bottom rows; the "
+              "middle bar's top-right corner is rounded. Red: 4 on the top "
+              "and bottom bars, running to their ends, 3 on each side and 3 "
+              "in the centre.",
+    "M.bold": "Three stems under a top bar. Each stem has 4 cells of red "
+              "above 3; the bar has a 3-cell piece on each side of the middle "
+              "stem.",
+    "Y.bold": "Arms four rows long step in to a 2-wide stem. Red: 3 at the "
+              "top of each arm and 4 on the stem.",
+    "N.bold": "Thin stepped diagonal with the top-left and bottom-right "
+              "corners cut. Red: 3 and 4 on each side, 4 on the diagonal, 2 "
+              "at the top left and bottom right.",
+    "V.bold": "Arms four rows long that step in to a point. Red: 3 at the top "
+              "of each arm and 3 on each diagonal.",
+    "I.bold": "A stem with a bar at the top and bottom. The bars have a "
+              "2-cell piece on each side of the stem; the stem is 3 over 3, "
+              "like H.",
+    "E.bold": "L with a top bar and a middle bar on the two centre rows, so "
+              "the two counters are equal. Red: 3 over 3 on the stem, 3 on "
+              "the top and middle bars, 4 on the foot.",
+    "C.bold": "O with the right side removed, 6 wide. The top and bottom red "
+              "run to the end, 4 cells each; the left side is 3 over 3.",
+    "R.bold": "P's bowl, one column wider, on K's lower leg, with K's red on "
+              "the leg.",
+    "B.bold": "Two equal bowls on a stem, with the middle bar on the two "
+              "centre rows. Red: 3 over 3 on the stem, 3 on the top and "
+              "middle bars, 2 on the upper bowl, 3 on the lower bowl and the "
+              "bottom bar.",
+    "H.bold": "Two stems and a crossbar on the two centre rows. Each stem has "
+              "3 cells of red above and below the crossbar, which is one "
               "4-cell piece.",
-    "E.bold": "L with S's top bar and S's middle bar, at the "
-              "same height as in S.",
-    "C.bold": "O with the right side removed; the red on the "
-              "top, bottom and left follows O. Later made one column narrower (6 wide), "
-              "with the top and bottom red kept at 4 cells, running to the end as in E and L.",
-    "R.bold": "A bowl on top of K's lower leg, with K's red "
-              "pieces on the leg.",
-    "B.bold": "Two bowls on a stem, with the middle bar at "
-              "the height of E's, so the lower bowl is the larger. Red follows E "
-              "on the stem and bars, plus a 3-cell piece on the lower bowl.",
-    "H.bold": "A's legs and crossbar with straight stems. "
-              "Each stem has a 3-cell piece above and below the crossbar, which "
-              "is one 4-cell piece.",
-    "U.bold": "O with the top removed. The sides were first "
-              "offset as in O; since U is mirror symmetric, both sides are now "
-              "3 over 3, as in H.",
-    "D.bold": "The first D was O with square left corners and "
-              "was too close to O, so the right side steps in at the top and "
-              "bottom. Red: 3 on each bar, 3 over 2 on the stem, 4 down the right.",
-    "G.bold": "Chosen from ten candidates (number 3). C with the lower-right corner rounded "
-              "and an inward bar whose turn corner is removed, so the bar and the "
-              "right side get separate 2-cell pieces that meet at a diagonal.",
-    "P.bold": "R's bowl without the leg, made one column narrower "
-              "than R on request.",
-    "T.bold": "A top bar on a 2-wide stem, like I. The bar has a "
-              "3-cell piece on each side of the stem; the stem is 3 over 2.",
-    "W.bold": "M upside down: three stems on a bottom bar, with "
-              "M's red mirrored.",
-    "X.bold": "Chosen from ten candidates (number 7). 7 wide, with Y's 2-wide arm ends three "
-              "rows long and a thin crossing. Red only at the four arm ends.",
-    "J.bold": "U's right side and bottom with a short hook on the "
-              "left.",
-    "Z.bold": "Chosen after two rounds of ten candidates. A 4-wide "
-              "staircase diagonal, whose cells join so it holds a 4-cell zigzag. "
-              "The top-right and bottom-left corners have 3-cell L pieces. Later the "
-              "bar pieces grew to 4 cells and the diagonal piece to 6 (one cell added "
-              "above and below), the one piece allowed past 4 cells.",
-    "F.bold": "E without the bottom bar; the lower stem piece runs "
-              "to the foot, as in P.",
-    "Q.bold": "Chosen from ten candidates (number 8). O with a flat tail: the bottom bar runs "
-              "one pulli past the corner. Left is 3 over 2 as in O, the bottom is 3, "
-              "and the lower right is a 4-cell L that runs out along the tail.",
+    "U.bold": "O with the top removed; both sides are 4 over 3.",
+    "D.bold": "O with square left corners and a right side that steps in at "
+              "the top and bottom. Red: 3 on each bar, 3 over 3 on the stem, "
+              "3 centred on the right.",
+    "G.bold": "C with the lower-right corner rounded and an inward bar on the "
+              "two centre rows whose turn corner is removed, so the bar (2 "
+              "cells) and the right side (3 cells) meet at a diagonal.",
+    "P.bold": "R's bowl without the leg, one column narrower; the bowl's "
+              "lower bar is on the two centre rows.",
+    "T.bold": "A top bar on a 2-wide stem. The bar has a 3-cell piece on each "
+              "side of the stem; the stem is 3 over 3, like H.",
+    "W.bold": "M upside down: three stems on a bottom bar, with M's red "
+              "mirrored.",
+    "X.bold": "7 wide, arm ends three rows long and a two-row crossing. Red "
+              "only at the four arm ends.",
+    "J.bold": "U's right side and bottom with a short hook on the left. The "
+              "stem is 4 over 3.",
+    "Z.bold": "A 4-wide staircase diagonal with one row doubled in the "
+              "middle. Red: 4 on each bar, 3-cell L pieces at the top-right "
+              "and bottom-left corners, and a 6-cell zigzag on the diagonal, "
+              "the one piece allowed past 4 cells.",
+    "F.bold": "E without the bottom bar; the lower stem piece is 3 cells, at "
+              "the foot.",
+    "Q.bold": "O with a flat tail: the bottom bar runs one pulli past the "
+              "corner. The lower right is a 4-cell L that runs out along the "
+              "tail, under a 4-cell piece on the right side.",
     "D01.bold": 'Small square of pulli with its centre 2 by 2 cells as one red piece.',
     "D02.bold": 'Small diamond (rows of 1, 3, 5, 3, 1 pulli) with a red centre square.',
     "D03.bold": 'Two small diamonds sharing their middle row, each with a red centre '
@@ -1098,7 +1064,7 @@ STY_HEAD = r"""%% margazhi.sty: the Margazhi kolam letters drawn with kolam-tikz
 %%   line width=<length>  any strand width, measured before scaling to height
 %% The ground is left transparent.
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{margazhi}[2026/11/29 v1.101 Margazhi kolam letters drawn with kolam-tikz]
+\ProvidesPackage{margazhi}[2026/11/30 v2.000 Margazhi kolam letters drawn with kolam-tikz]
 \RequirePackage{kolam-tikz}
 \RequirePackage{graphicx}
 \definecolor{margazhired}{HTML}{A43C0E}
@@ -1262,7 +1228,9 @@ STY_HEAD = r"""%% margazhi.sty: the Margazhi kolam letters drawn with kolam-tikz
 def sty_glyph(name: str, key: str, filled: bool) -> list[str]:
     """The macro that draws one glyph, filled or as an outline, at the origin."""
     rule = BOLD_RULES[name]
-    width, height = len(GLYPHS[name][0]), len(GLYPHS[name])
+    # Every box is as tall as a letter, so designs (9 rows) keep their size
+    # beside the letters (10 rows) when \margazhi scales boxes to one height.
+    width, height = len(GLYPHS[name][0]), max(len(GLYPHS[name]), len(GLYPHS["A.bold"]))
     return [f"\\expandafter\\def\\csname margazhi@glyph@{ord(key)}\\endcsname{{%",
             "\\begin{tikzpicture}[kolam grid]",
             f"  \\path[use as bounding box] (-.6,-.6) rectangle ({width - 1 + .6},{height - 1 + .6});",

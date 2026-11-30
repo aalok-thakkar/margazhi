@@ -21,9 +21,9 @@ Both forms follow one case rule: uppercase letters are filled, lowercase letters
 
 ![A.bold](A-bold.png)
 
-Bold, 7 by 9; gate rule: gates between channel cells closed.
+Bold, 7 by 10; gate rule: gates between channel cells closed.
 
-It started from the fourth gate-pattern variant of the double-line A. One pulli was then dropped from the top so the apex row has three pulli, and the lowest two pulli of each leg were joined. Red: 2 cells at the apex, 2 over 3 on each leg, 4 on the crossbar.
+Apex of three pulli, legs joined at the foot. The crossbar sits on the two centre rows, as H's does, with one row of counter above it. Red: 2 at the apex, 2 on each side above the crossbar, 4 on the crossbar, 3 on each leg.
 
 Bitmap (`#` is a pulli, top row first):
 
@@ -37,16 +37,17 @@ Bitmap (`#` is a pulli, top row first):
 ##...##
 ##...##
 ##...##
+##...##
 ```
 
 Gates always open: (0, 0)-(1, 0), (5, 0)-(6, 0).
 
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
-- 2 cells: (2,7) (3,7)
-- 2 cells: (0,4) (0,5)
-- 2 cells: (5,4) (5,5)
-- 4 cells: (1,3) (2,3) (3,3) (4,3)
+- 2 cells: (2,8) (3,8)
+- 2 cells: (0,5) (0,6)
+- 2 cells: (5,5) (5,6)
+- 4 cells: (1,4) (2,4) (3,4) (4,4)
 - 3 cells: (0,0) (0,1) (0,2)
 - 3 cells: (5,0) (5,1) (5,2)
 
@@ -54,15 +55,16 @@ Red segments (cells named by their lower-left pulli, origin at the bottom-left p
 
 ![B.bold](B-bold.png)
 
-Bold, 7 by 9; gate rule: gates between channel cells closed.
+Bold, 7 by 10; gate rule: gates between channel cells closed.
 
-Two bowls on a stem, with the middle bar at the height of E's, so the lower bowl is the larger. Red follows E on the stem and bars, plus a 3-cell piece on the lower bowl.
+Two equal bowls on a stem, with the middle bar on the two centre rows. Red: 3 over 3 on the stem, 3 on the top and middle bars, 2 on the upper bowl, 3 on the lower bowl and the bottom bar.
 
 Bitmap (`#` is a pulli, top row first):
 
 ```
 ######.
 #######
+##...##
 ##...##
 ######.
 #######
@@ -76,7 +78,8 @@ Red segments (cells named by their lower-left pulli, origin at the bottom-left p
 
 - 3 cells: (0,5) (0,6) (0,7)
 - 3 cells: (0,1) (0,2) (0,3)
-- 3 cells: (2,7) (3,7) (4,7)
+- 3 cells: (2,8) (3,8) (4,8)
+- 2 cells: (5,6) (5,7)
 - 3 cells: (1,4) (2,4) (3,4)
 - 3 cells: (5,1) (5,2) (5,3)
 - 3 cells: (1,0) (2,0) (3,0)
@@ -85,9 +88,9 @@ Red segments (cells named by their lower-left pulli, origin at the bottom-left p
 
 ![C.bold](C-bold.png)
 
-Bold, 6 by 9; gate rule: gates between channel cells closed.
+Bold, 6 by 10; gate rule: gates between channel cells closed.
 
-O with the right side removed; the red on the top, bottom and left follows O. Later made one column narrower (6 wide), with the top and bottom red kept at 4 cells, running to the end as in E and L.
+O with the right side removed, 6 wide. The top and bottom red run to the end, 4 cells each; the left side is 3 over 3.
 
 Bitmap (`#` is a pulli, top row first):
 
@@ -99,24 +102,25 @@ Bitmap (`#` is a pulli, top row first):
 ##....
 ##....
 ##....
+##....
 ######
 .#####
 ```
 
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
-- 4 cells: (1,7) (2,7) (3,7) (4,7)
-- 3 cells: (0,4) (0,5) (0,6)
-- 2 cells: (0,1) (0,2)
+- 4 cells: (1,8) (2,8) (3,8) (4,8)
+- 3 cells: (0,5) (0,6) (0,7)
+- 3 cells: (0,1) (0,2) (0,3)
 - 4 cells: (1,0) (2,0) (3,0) (4,0)
 
 ## D.bold
 
 ![D.bold](D-bold.png)
 
-Bold, 7 by 9; gate rule: gates between channel cells closed.
+Bold, 7 by 10; gate rule: gates between channel cells closed.
 
-The first D was O with square left corners and was too close to O, so the right side steps in at the top and bottom. Red: 3 on each bar, 3 over 2 on the stem, 4 down the right.
+O with square left corners and a right side that steps in at the top and bottom. Red: 3 on each bar, 3 over 3 on the stem, 3 centred on the right.
 
 Bitmap (`#` is a pulli, top row first):
 
@@ -127,6 +131,7 @@ Bitmap (`#` is a pulli, top row first):
 ##...##
 ##...##
 ##...##
+##...##
 ##..###
 ######.
 #####..
@@ -134,10 +139,10 @@ Bitmap (`#` is a pulli, top row first):
 
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
-- 3 cells: (1,7) (2,7) (3,7)
-- 3 cells: (0,4) (0,5) (0,6)
-- 2 cells: (0,1) (0,2)
-- 4 cells: (5,2) (5,3) (5,4) (5,5)
+- 3 cells: (1,8) (2,8) (3,8)
+- 3 cells: (0,5) (0,6) (0,7)
+- 3 cells: (0,1) (0,2) (0,3)
+- 3 cells: (5,3) (5,4) (5,5)
 - 3 cells: (1,0) (2,0) (3,0)
 
 ## D01.bold
@@ -476,15 +481,16 @@ Red segments (cells named by their lower-left pulli, origin at the bottom-left p
 
 ![E.bold](E-bold.png)
 
-Bold, 6 by 9; gate rule: gates between channel cells closed.
+Bold, 6 by 10; gate rule: gates between channel cells closed.
 
-L with S's top bar and S's middle bar, at the same height as in S.
+L with a top bar and a middle bar on the two centre rows, so the two counters are equal. Red: 3 over 3 on the stem, 3 on the top and middle bars, 4 on the foot.
 
 Bitmap (`#` is a pulli, top row first):
 
 ```
 ######
 ######
+##....
 ##....
 #####.
 #####.
@@ -497,7 +503,7 @@ Bitmap (`#` is a pulli, top row first):
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
 - 3 cells: (0,5) (0,6) (0,7)
-- 3 cells: (2,7) (3,7) (4,7)
+- 3 cells: (2,8) (3,8) (4,8)
 - 3 cells: (1,4) (2,4) (3,4)
 - 3 cells: (0,1) (0,2) (0,3)
 - 4 cells: (1,0) (2,0) (3,0) (4,0)
@@ -506,15 +512,16 @@ Red segments (cells named by their lower-left pulli, origin at the bottom-left p
 
 ![F.bold](F-bold.png)
 
-Bold, 6 by 9; gate rule: gates between channel cells closed.
+Bold, 6 by 10; gate rule: gates between channel cells closed.
 
-E without the bottom bar; the lower stem piece runs to the foot, as in P.
+E without the bottom bar; the lower stem piece is 3 cells, at the foot.
 
 Bitmap (`#` is a pulli, top row first):
 
 ```
 ######
 ######
+##....
 ##....
 #####.
 #####.
@@ -527,7 +534,7 @@ Bitmap (`#` is a pulli, top row first):
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
 - 3 cells: (0,5) (0,6) (0,7)
-- 3 cells: (2,7) (3,7) (4,7)
+- 3 cells: (2,8) (3,8) (4,8)
 - 3 cells: (1,4) (2,4) (3,4)
 - 3 cells: (0,0) (0,1) (0,2)
 
@@ -535,9 +542,9 @@ Red segments (cells named by their lower-left pulli, origin at the bottom-left p
 
 ![G.bold](G-bold.png)
 
-Bold, 7 by 9; gate rule: gates between channel cells closed.
+Bold, 7 by 10; gate rule: gates between channel cells closed.
 
-Chosen from ten candidates (number 3). C with the lower-right corner rounded and an inward bar whose turn corner is removed, so the bar and the right side get separate 2-cell pieces that meet at a diagonal.
+C with the lower-right corner rounded and an inward bar on the two centre rows whose turn corner is removed, so the bar (2 cells) and the right side (3 cells) meet at a diagonal.
 
 Bitmap (`#` is a pulli, top row first):
 
@@ -549,26 +556,27 @@ Bitmap (`#` is a pulli, top row first):
 ##.###.
 ##.####
 ##...##
+##...##
 #######
 .#####.
 ```
 
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
-- 4 cells: (1,7) (2,7) (3,7) (4,7)
-- 3 cells: (0,4) (0,5) (0,6)
-- 2 cells: (0,1) (0,2)
-- 2 cells: (3,3) (4,3)
-- 2 cells: (5,1) (5,2)
+- 4 cells: (1,8) (2,8) (3,8) (4,8)
+- 3 cells: (0,5) (0,6) (0,7)
+- 3 cells: (0,1) (0,2) (0,3)
+- 2 cells: (3,4) (4,4)
+- 3 cells: (5,1) (5,2) (5,3)
 - 4 cells: (1,0) (2,0) (3,0) (4,0)
 
 ## H.bold
 
 ![H.bold](H-bold.png)
 
-Bold, 7 by 9; gate rule: gates between channel cells closed.
+Bold, 7 by 10; gate rule: gates between channel cells closed.
 
-A's legs and crossbar with straight stems. Each stem has a 3-cell piece above and below the crossbar, which is one 4-cell piece.
+Two stems and a crossbar on the two centre rows. Each stem has 3 cells of red above and below the crossbar, which is one 4-cell piece.
 
 Bitmap (`#` is a pulli, top row first):
 
@@ -582,23 +590,24 @@ Bitmap (`#` is a pulli, top row first):
 ##...##
 ##...##
 ##...##
+##...##
 ```
 
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
-- 3 cells: (0,5) (0,6) (0,7)
+- 3 cells: (0,6) (0,7) (0,8)
 - 3 cells: (0,0) (0,1) (0,2)
-- 3 cells: (5,5) (5,6) (5,7)
+- 3 cells: (5,6) (5,7) (5,8)
 - 3 cells: (5,0) (5,1) (5,2)
-- 4 cells: (1,3) (2,3) (3,3) (4,3)
+- 4 cells: (1,4) (2,4) (3,4) (4,4)
 
 ## I.bold
 
 ![I.bold](I-bold.png)
 
-Bold, 6 by 9; gate rule: gates between channel cells closed.
+Bold, 6 by 10; gate rule: gates between channel cells closed.
 
-A stem with a bar at the top and bottom. The bars have a 2-cell piece on each side of the stem; the stem has one 4-cell piece.
+A stem with a bar at the top and bottom. The bars have a 2-cell piece on each side of the stem; the stem is 3 over 3, like H.
 
 Bitmap (`#` is a pulli, top row first):
 
@@ -610,15 +619,17 @@ Bitmap (`#` is a pulli, top row first):
 ..##..
 ..##..
 ..##..
+..##..
 ######
 ######
 ```
 
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
-- 2 cells: (0,7) (1,7)
-- 2 cells: (3,7) (4,7)
-- 4 cells: (2,2) (2,3) (2,4) (2,5)
+- 2 cells: (0,8) (1,8)
+- 2 cells: (3,8) (4,8)
+- 3 cells: (2,5) (2,6) (2,7)
+- 3 cells: (2,1) (2,2) (2,3)
 - 2 cells: (0,0) (1,0)
 - 2 cells: (3,0) (4,0)
 
@@ -626,13 +637,14 @@ Red segments (cells named by their lower-left pulli, origin at the bottom-left p
 
 ![J.bold](J-bold.png)
 
-Bold, 6 by 9; gate rule: gates between channel cells closed.
+Bold, 6 by 10; gate rule: gates between channel cells closed.
 
-U's right side and bottom with a short hook on the left.
+U's right side and bottom with a short hook on the left. The stem is 4 over 3.
 
 Bitmap (`#` is a pulli, top row first):
 
 ```
+....##
 ....##
 ....##
 ....##
@@ -646,7 +658,7 @@ Bitmap (`#` is a pulli, top row first):
 
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
-- 3 cells: (4,5) (4,6) (4,7)
+- 4 cells: (4,5) (4,6) (4,7) (4,8)
 - 3 cells: (4,1) (4,2) (4,3)
 - 3 cells: (1,0) (2,0) (3,0)
 - 2 cells: (0,1) (0,2)
@@ -655,9 +667,9 @@ Red segments (cells named by their lower-left pulli, origin at the bottom-left p
 
 ![K.bold](K-bold.png)
 
-Bold, 7 by 9; gate rule: gates between channel cells closed.
+Bold, 7 by 10; gate rule: gates between channel cells closed.
 
-The first K had fat arms with no red. It was redrawn with thinner, steeper arms (v1 of ten alternatives), and each arm got 2-cell red pieces.
+Thin, steep arms that meet the stem in a joint on the two centre rows. Red: 2, 3, 2 down the stem and 2 on each arm segment.
 
 Bitmap (`#` is a pulli, top row first):
 
@@ -667,6 +679,7 @@ Bitmap (`#` is a pulli, top row first):
 ##.###.
 ##.###.
 #####..
+#####..
 ##.###.
 ##.###.
 ##..###
@@ -675,11 +688,11 @@ Bitmap (`#` is a pulli, top row first):
 
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
-- 2 cells: (0,6) (0,7)
-- 2 cells: (0,3) (0,4)
+- 2 cells: (0,7) (0,8)
+- 3 cells: (0,3) (0,4) (0,5)
 - 2 cells: (0,0) (0,1)
-- 2 cells: (4,7) (5,7)
-- 2 cells: (3,5) (4,5)
+- 2 cells: (4,8) (5,8)
+- 2 cells: (3,6) (4,6)
 - 2 cells: (3,2) (4,2)
 - 2 cells: (4,0) (5,0)
 
@@ -687,9 +700,9 @@ Red segments (cells named by their lower-left pulli, origin at the bottom-left p
 
 ![L.bold](L-bold.png)
 
-Bold, 6 by 9; gate rule: gates between channel cells closed.
+Bold, 6 by 10; gate rule: gates between channel cells closed.
 
-The stem is split into two 3-cell pieces, so no piece is longer than 4. The foot is one 4-cell piece.
+The stem is 4 over 3 and the foot is one 4-cell piece.
 
 Bitmap (`#` is a pulli, top row first):
 
@@ -701,15 +714,16 @@ Bitmap (`#` is a pulli, top row first):
 ##....
 ##....
 ##....
+##....
 ######
 ######
 ```
 
-Gates always open: (0, 8)-(1, 8), (5, 0)-(5, 1).
+Gates always open: (0, 9)-(1, 9), (5, 0)-(5, 1).
 
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
-- 3 cells: (0,5) (0,6) (0,7)
+- 4 cells: (0,5) (0,6) (0,7) (0,8)
 - 3 cells: (0,1) (0,2) (0,3)
 - 4 cells: (1,0) (2,0) (3,0) (4,0)
 
@@ -717,9 +731,9 @@ Red segments (cells named by their lower-left pulli, origin at the bottom-left p
 
 ![M.bold](M-bold.png)
 
-Bold, 10 by 9; gate rule: gates between channel cells closed.
+Bold, 10 by 10; gate rule: gates between channel cells closed.
 
-Three stems under a top bar (v10 of ten alternatives). Each stem has two 3-cell pieces; the bar has a 3-cell piece on each side of the middle stem.
+Three stems under a top bar. Each stem has 4 cells of red above 3; the bar has a 3-cell piece on each side of the middle stem.
 
 Bitmap (`#` is a pulli, top row first):
 
@@ -733,32 +747,34 @@ Bitmap (`#` is a pulli, top row first):
 ##..##..##
 ##..##..##
 ##..##..##
+##..##..##
 ```
 
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
-- 3 cells: (1,7) (2,7) (3,7)
-- 3 cells: (5,7) (6,7) (7,7)
-- 3 cells: (0,4) (0,5) (0,6)
+- 3 cells: (1,8) (2,8) (3,8)
+- 3 cells: (5,8) (6,8) (7,8)
+- 4 cells: (0,4) (0,5) (0,6) (0,7)
 - 3 cells: (0,0) (0,1) (0,2)
-- 3 cells: (4,4) (4,5) (4,6)
+- 4 cells: (4,4) (4,5) (4,6) (4,7)
 - 3 cells: (4,0) (4,1) (4,2)
-- 3 cells: (8,4) (8,5) (8,6)
+- 4 cells: (8,4) (8,5) (8,6) (8,7)
 - 3 cells: (8,0) (8,1) (8,2)
 
 ## N.bold
 
 ![N.bold](N-bold.png)
 
-Bold, 8 by 9; gate rule: gates between channel cells closed.
+Bold, 8 by 10; gate rule: gates between channel cells closed.
 
-Thin stepped diagonal with the top-left and bottom-right corners cut (v8 of ten alternatives). The red is symmetric under a half turn; the bottom-right piece is a 2-cell bar to match the top left.
+Thin stepped diagonal with the top-left and bottom-right corners cut. Red: 3 and 4 on each side, 4 on the diagonal, 2 at the top left and bottom right.
 
 Bitmap (`#` is a pulli, top row first):
 
 ```
 .###..##
 ####..##
+##.##.##
 ##.##.##
 ##.##.##
 ##.##.##
@@ -771,20 +787,20 @@ Bitmap (`#` is a pulli, top row first):
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
 - 3 cells: (0,0) (0,1) (0,2)
-- 3 cells: (0,4) (0,5) (0,6)
-- 2 cells: (1,7) (2,7)
-- 3 cells: (3,3) (3,4) (3,5)
-- 3 cells: (6,5) (6,6) (6,7)
-- 3 cells: (6,1) (6,2) (6,3)
+- 4 cells: (0,4) (0,5) (0,6) (0,7)
+- 2 cells: (1,8) (2,8)
+- 4 cells: (3,3) (3,4) (3,5) (3,6)
+- 3 cells: (6,6) (6,7) (6,8)
+- 4 cells: (6,1) (6,2) (6,3) (6,4)
 - 2 cells: (4,0) (5,0)
 
 ## O.bold
 
 ![O.bold](O-bold.png)
 
-Bold, 7 by 9; gate rule: gates between channel cells closed.
+Bold, 7 by 10; gate rule: gates between channel cells closed.
 
-The sides are not mirror images: the left side is 3 over 2 and the right side is 2 over 3, so the longer pieces sit at the top left and bottom right. Top and bottom are 4 each.
+Top and bottom are 4 each and both sides are 3 over 3, so the red is symmetric both ways.
 
 Bitmap (`#` is a pulli, top row first):
 
@@ -796,16 +812,17 @@ Bitmap (`#` is a pulli, top row first):
 ##...##
 ##...##
 ##...##
+##...##
 #######
 .#####.
 ```
 
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
-- 4 cells: (1,7) (2,7) (3,7) (4,7)
-- 3 cells: (0,4) (0,5) (0,6)
-- 2 cells: (0,1) (0,2)
-- 2 cells: (5,5) (5,6)
+- 4 cells: (1,8) (2,8) (3,8) (4,8)
+- 3 cells: (0,5) (0,6) (0,7)
+- 3 cells: (0,1) (0,2) (0,3)
+- 3 cells: (5,5) (5,6) (5,7)
 - 3 cells: (5,1) (5,2) (5,3)
 - 4 cells: (1,0) (2,0) (3,0) (4,0)
 
@@ -813,9 +830,9 @@ Red segments (cells named by their lower-left pulli, origin at the bottom-left p
 
 ![P.bold](P-bold.png)
 
-Bold, 6 by 9; gate rule: gates between channel cells closed.
+Bold, 6 by 10; gate rule: gates between channel cells closed.
 
-R's bowl without the leg, made one column narrower than R on request.
+R's bowl without the leg, one column narrower; the bowl's lower bar is on the two centre rows.
 
 Bitmap (`#` is a pulli, top row first):
 
@@ -829,23 +846,24 @@ Bitmap (`#` is a pulli, top row first):
 ##....
 ##....
 ##....
+##....
 ```
 
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
-- 3 cells: (0,4) (0,5) (0,6)
+- 3 cells: (0,5) (0,6) (0,7)
 - 3 cells: (0,0) (0,1) (0,2)
-- 3 cells: (1,7) (2,7) (3,7)
-- 3 cells: (4,4) (4,5) (4,6)
-- 3 cells: (1,3) (2,3) (3,3)
+- 3 cells: (1,8) (2,8) (3,8)
+- 3 cells: (4,5) (4,6) (4,7)
+- 3 cells: (1,4) (2,4) (3,4)
 
 ## Q.bold
 
 ![Q.bold](Q-bold.png)
 
-Bold, 8 by 9; gate rule: gates between channel cells closed.
+Bold, 8 by 10; gate rule: gates between channel cells closed.
 
-Chosen from ten candidates (number 8). O with a flat tail: the bottom bar runs one pulli past the corner. Left is 3 over 2 as in O, the bottom is 3, and the lower right is a 4-cell L that runs out along the tail.
+O with a flat tail: the bottom bar runs one pulli past the corner. The lower right is a 4-cell L that runs out along the tail, under a 4-cell piece on the right side.
 
 Bitmap (`#` is a pulli, top row first):
 
@@ -857,16 +875,17 @@ Bitmap (`#` is a pulli, top row first):
 ##...##.
 ##...##.
 ##...##.
+##...##.
 ########
 .#######
 ```
 
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
-- 4 cells: (1,7) (2,7) (3,7) (4,7)
-- 3 cells: (0,4) (0,5) (0,6)
-- 2 cells: (0,1) (0,2)
-- 3 cells: (5,4) (5,5) (5,6)
+- 4 cells: (1,8) (2,8) (3,8) (4,8)
+- 3 cells: (0,5) (0,6) (0,7)
+- 3 cells: (0,1) (0,2) (0,3)
+- 4 cells: (5,4) (5,5) (5,6) (5,7)
 - 4 cells: (5,2) (5,1) (5,0) (6,0)
 - 3 cells: (1,0) (2,0) (3,0)
 
@@ -874,9 +893,9 @@ Red segments (cells named by their lower-left pulli, origin at the bottom-left p
 
 ![R.bold](R-bold.png)
 
-Bold, 7 by 9; gate rule: gates between channel cells closed.
+Bold, 7 by 10; gate rule: gates between channel cells closed.
 
-A bowl on top of K's lower leg, with K's red pieces on the leg.
+P's bowl, one column wider, on K's lower leg, with K's red on the leg.
 
 Bitmap (`#` is a pulli, top row first):
 
@@ -888,17 +907,18 @@ Bitmap (`#` is a pulli, top row first):
 #######
 ######.
 ##.###.
+##.###.
 ##..###
 ##..###
 ```
 
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
-- 3 cells: (0,4) (0,5) (0,6)
+- 3 cells: (0,5) (0,6) (0,7)
 - 3 cells: (0,0) (0,1) (0,2)
-- 3 cells: (1,7) (2,7) (3,7)
-- 3 cells: (5,4) (5,5) (5,6)
-- 2 cells: (1,3) (2,3)
+- 3 cells: (1,8) (2,8) (3,8)
+- 3 cells: (5,5) (5,6) (5,7)
+- 2 cells: (1,4) (2,4)
 - 2 cells: (3,2) (4,2)
 - 2 cells: (4,0) (5,0)
 
@@ -906,15 +926,16 @@ Red segments (cells named by their lower-left pulli, origin at the bottom-left p
 
 ![S.bold](S-bold.png)
 
-Bold, 7 by 9; gate rule: gates between channel cells closed.
+Bold, 7 by 10; gate rule: gates between channel cells closed.
 
-The middle bar is one row above centre, as in the other bold letters with a middle stroke. Later the middle bar's top-right corner was rounded, and the red was set to 4 cells on the top and bottom bars (running to their ends, as in C), 3 on each side and 3 in the centre.
+Three bars on the two top, two centre and two bottom rows; the middle bar's top-right corner is rounded. Red: 4 on the top and bottom bars, running to their ends, 3 on each side and 3 in the centre.
 
 Bitmap (`#` is a pulli, top row first):
 
 ```
 .######
 #######
+##.....
 ##.....
 ######.
 #######
@@ -926,8 +947,8 @@ Bitmap (`#` is a pulli, top row first):
 
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
-- 4 cells: (2,7) (3,7) (4,7) (5,7)
-- 3 cells: (0,4) (0,5) (0,6)
+- 4 cells: (2,8) (3,8) (4,8) (5,8)
+- 3 cells: (0,5) (0,6) (0,7)
 - 3 cells: (2,4) (3,4) (4,4)
 - 3 cells: (5,1) (5,2) (5,3)
 - 4 cells: (0,0) (1,0) (2,0) (3,0)
@@ -936,15 +957,16 @@ Red segments (cells named by their lower-left pulli, origin at the bottom-left p
 
 ![T.bold](T-bold.png)
 
-Bold, 8 by 9; gate rule: gates between channel cells closed.
+Bold, 8 by 10; gate rule: gates between channel cells closed.
 
-A top bar on a 2-wide stem, like I. The bar has a 3-cell piece on each side of the stem; the stem is 3 over 2.
+A top bar on a 2-wide stem. The bar has a 3-cell piece on each side of the stem; the stem is 3 over 3, like H.
 
 Bitmap (`#` is a pulli, top row first):
 
 ```
 ########
 ########
+...##...
 ...##...
 ...##...
 ...##...
@@ -956,22 +978,23 @@ Bitmap (`#` is a pulli, top row first):
 
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
-- 3 cells: (0,7) (1,7) (2,7)
-- 3 cells: (4,7) (5,7) (6,7)
-- 3 cells: (3,3) (3,4) (3,5)
-- 2 cells: (3,0) (3,1)
+- 3 cells: (0,8) (1,8) (2,8)
+- 3 cells: (4,8) (5,8) (6,8)
+- 3 cells: (3,4) (3,5) (3,6)
+- 3 cells: (3,0) (3,1) (3,2)
 
 ## U.bold
 
 ![U.bold](U-bold.png)
 
-Bold, 7 by 9; gate rule: gates between channel cells closed.
+Bold, 7 by 10; gate rule: gates between channel cells closed.
 
-O with the top removed. The sides were first offset as in O; since U is mirror symmetric, both sides are now 3 over 3, as in H.
+O with the top removed; both sides are 4 over 3.
 
 Bitmap (`#` is a pulli, top row first):
 
 ```
+##...##
 ##...##
 ##...##
 ##...##
@@ -985,9 +1008,9 @@ Bitmap (`#` is a pulli, top row first):
 
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
-- 3 cells: (0,5) (0,6) (0,7)
+- 4 cells: (0,5) (0,6) (0,7) (0,8)
 - 3 cells: (0,1) (0,2) (0,3)
-- 3 cells: (5,5) (5,6) (5,7)
+- 4 cells: (5,5) (5,6) (5,7) (5,8)
 - 3 cells: (5,1) (5,2) (5,3)
 - 4 cells: (1,0) (2,0) (3,0) (4,0)
 
@@ -995,9 +1018,9 @@ Red segments (cells named by their lower-left pulli, origin at the bottom-left p
 
 ![V.bold](V-bold.png)
 
-Bold, 8 by 9; gate rule: gates between channel cells closed.
+Bold, 8 by 10; gate rule: gates between channel cells closed.
 
-Y's arms continued down to a point. Red: 3 cells at the top of each arm and 2 on each diagonal step.
+Arms four rows long that step in to a point. Red: 3 at the top of each arm and 3 on each diagonal.
 
 Bitmap (`#` is a pulli, top row first):
 
@@ -1006,6 +1029,7 @@ Bitmap (`#` is a pulli, top row first):
 ##....##
 ##....##
 ##....##
+.##..##.
 .##..##.
 .##..##.
 .##..##.
@@ -1015,22 +1039,23 @@ Bitmap (`#` is a pulli, top row first):
 
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
-- 3 cells: (0,5) (0,6) (0,7)
-- 2 cells: (1,2) (1,3)
-- 3 cells: (6,5) (6,6) (6,7)
-- 2 cells: (5,2) (5,3)
+- 3 cells: (0,6) (0,7) (0,8)
+- 3 cells: (1,2) (1,3) (1,4)
+- 3 cells: (6,6) (6,7) (6,8)
+- 3 cells: (5,2) (5,3) (5,4)
 
 ## W.bold
 
 ![W.bold](W-bold.png)
 
-Bold, 10 by 9; gate rule: gates between channel cells closed.
+Bold, 10 by 10; gate rule: gates between channel cells closed.
 
 M upside down: three stems on a bottom bar, with M's red mirrored.
 
 Bitmap (`#` is a pulli, top row first):
 
 ```
+##..##..##
 ##..##..##
 ##..##..##
 ##..##..##
@@ -1046,20 +1071,20 @@ Red segments (cells named by their lower-left pulli, origin at the bottom-left p
 
 - 3 cells: (1,0) (2,0) (3,0)
 - 3 cells: (5,0) (6,0) (7,0)
-- 3 cells: (0,1) (0,2) (0,3)
-- 3 cells: (0,5) (0,6) (0,7)
-- 3 cells: (4,1) (4,2) (4,3)
-- 3 cells: (4,5) (4,6) (4,7)
-- 3 cells: (8,1) (8,2) (8,3)
-- 3 cells: (8,5) (8,6) (8,7)
+- 4 cells: (0,1) (0,2) (0,3) (0,4)
+- 3 cells: (0,6) (0,7) (0,8)
+- 4 cells: (4,1) (4,2) (4,3) (4,4)
+- 3 cells: (4,6) (4,7) (4,8)
+- 4 cells: (8,1) (8,2) (8,3) (8,4)
+- 3 cells: (8,6) (8,7) (8,8)
 
 ## X.bold
 
 ![X.bold](X-bold.png)
 
-Bold, 7 by 9; gate rule: gates between channel cells closed.
+Bold, 7 by 10; gate rule: gates between channel cells closed.
 
-Chosen from ten candidates (number 7). 7 wide, with Y's 2-wide arm ends three rows long and a thin crossing. Red only at the four arm ends.
+7 wide, arm ends three rows long and a two-row crossing. Red only at the four arm ends.
 
 Bitmap (`#` is a pulli, top row first):
 
@@ -1069,6 +1094,7 @@ Bitmap (`#` is a pulli, top row first):
 ##...##
 .##.##.
 ..###..
+..###..
 .##.##.
 ##...##
 ##...##
@@ -1077,8 +1103,8 @@ Bitmap (`#` is a pulli, top row first):
 
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
-- 2 cells: (0,6) (0,7)
-- 2 cells: (5,6) (5,7)
+- 2 cells: (0,7) (0,8)
+- 2 cells: (5,7) (5,8)
 - 2 cells: (0,0) (0,1)
 - 2 cells: (5,0) (5,1)
 
@@ -1086,13 +1112,14 @@ Red segments (cells named by their lower-left pulli, origin at the bottom-left p
 
 ![Y.bold](Y-bold.png)
 
-Bold, 8 by 9; gate rule: gates between channel cells closed.
+Bold, 8 by 10; gate rule: gates between channel cells closed.
 
-The arms step in diagonally to a 2-wide stem. Red sits at the top of each arm and along the stem.
+Arms four rows long step in to a 2-wide stem. Red: 3 at the top of each arm and 4 on the stem.
 
 Bitmap (`#` is a pulli, top row first):
 
 ```
+##....##
 ##....##
 ##....##
 ##....##
@@ -1106,17 +1133,17 @@ Bitmap (`#` is a pulli, top row first):
 
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
-- 2 cells: (0,6) (0,7)
-- 2 cells: (6,6) (6,7)
+- 3 cells: (0,6) (0,7) (0,8)
+- 3 cells: (6,6) (6,7) (6,8)
 - 4 cells: (3,0) (3,1) (3,2) (3,3)
 
 ## Z.bold
 
 ![Z.bold](Z-bold.png)
 
-Bold, 8 by 9; gate rule: gates between channel cells closed.
+Bold, 8 by 10; gate rule: gates between channel cells closed.
 
-Chosen after two rounds of ten candidates. A 4-wide staircase diagonal, whose cells join so it holds a 4-cell zigzag. The top-right and bottom-left corners have 3-cell L pieces. Later the bar pieces grew to 4 cells and the diagonal piece to 6 (one cell added above and below), the one piece allowed past 4 cells.
+A 4-wide staircase diagonal with one row doubled in the middle. Red: 4 on each bar, 3-cell L pieces at the top-right and bottom-left corners, and a 6-cell zigzag on the diagonal, the one piece allowed past 4 cells.
 
 Bitmap (`#` is a pulli, top row first):
 
@@ -1126,6 +1153,7 @@ Bitmap (`#` is a pulli, top row first):
 ....####
 ...####.
 ..####..
+..####..
 .####...
 ####....
 ########
@@ -1134,8 +1162,8 @@ Bitmap (`#` is a pulli, top row first):
 
 Red segments (cells named by their lower-left pulli, origin at the bottom-left pulli):
 
-- 4 cells: (0,7) (1,7) (2,7) (3,7)
-- 3 cells: (5,7) (6,7) (6,6)
-- 6 cells: (4,5) (4,4) (3,4) (3,3) (2,3) (2,2)
+- 4 cells: (0,8) (1,8) (2,8) (3,8)
+- 3 cells: (5,8) (6,8) (6,7)
+- 6 cells: (4,6) (4,5) (3,5) (3,4) (2,4) (2,3)
 - 4 cells: (3,0) (4,0) (5,0) (6,0)
 - 3 cells: (0,1) (0,0) (1,0)

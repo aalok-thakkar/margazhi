@@ -22,6 +22,10 @@ to build the fonts.
 ChangeLog
 ---------
 
+2026-11-30 (Aalok Thakkar) Margazhi Version 2.000
+- All capitals (and so the lowercase outlines) redrawn ten pulli tall, with
+  middle bars on the centre rows. Designs unchanged. Ascent 1020.
+
 2026-11-29 (Aalok Thakkar) Margazhi Version 1.101
 - S redrawn (rounded middle corner, longer red pieces); U given matching red
   on both sides.

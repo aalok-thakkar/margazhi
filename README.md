@@ -7,9 +7,10 @@ strand loops around a grid of dots (pulli). It is named after Margazhi, the
 Tamil month (mid-December to mid-January) when kolams are drawn in front of
 homes every morning.
 
-Each glyph is a kolam on a grid nine pulli tall, generated from a rule: a gate
-between two pulli is closed exactly when it lies between two cells of the same
-channel, and every closed channel of two or more cells is filled.
+Each letter is a kolam on a grid ten pulli tall (the designs are nine),
+generated from a rule: a gate between two pulli is closed exactly when it lies
+between two cells of the same channel, and every closed channel of two or more
+cells is filled.
 
 ![Specimen](specimen/specimen.png)
 
@@ -26,7 +27,7 @@ channel, and every closed channel of two or more cells is filled.
 - **Kerning** for sixteen pairs such as LT, TA and FJ, in every case
   combination.
 
-Version 1.101. The font has A–Z, a–z, the twelve designs and the space; it has
+Version 2.000. The font has A–Z, a–z, the twelve designs and the space; it has
 no digits or punctuation as such.
 
 **Download:** the latest zip is on the

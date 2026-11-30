@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.000 (2026-11-30)
+
+- Every capital is redrawn on a grid ten pulli tall instead of nine, and the
+  lowercase outlines with them. Middle bars (A, B, E, F, G, H, P, R, S) sit on
+  the two centre rows, so the counters above and below are equal and the bars
+  line up across a word. The red pieces are redrawn to match.
+- Kerning: PJ is -150 (was -50); the other fifteen pairs are unchanged.
+- The twelve designs are unchanged and stay nine pulli tall.
+- Line metrics: the ascent is 1020 units (was 920), so lines are taller.
+- `margazhi.sty`: every box is ten rows tall, so the designs keep their size
+  beside the letters.
+
 ## 1.101 (2026-11-29)
 
 - S: the middle bar's top-right corner is rounded, and the red is 4 cells on

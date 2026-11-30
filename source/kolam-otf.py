@@ -49,9 +49,9 @@ MARGIN = .6  # grid units of bounding box around the pulli in kolam-glyphs.py do
 FLATNESS = .3  # largest distance in font units between a curve and its polyline
 SPACE = 400  # advance width of the space
 DESCENT = 150  # line gap below the baseline, in font units
-ASCENT = 920  # above the tallest glyph of either weight, so both weights share line metrics
+ASCENT = 1020  # above the tallest glyph of either weight, so both weights share line metrics
 FAMILY = "Margazhi"  # the font family name
-VERSION = "1.101"
+VERSION = "2.000"
 COPYRIGHT = "Copyright 2026 Aalok Thakkar"
 PROJECT_URL = "https://github.com/aalok-thakkar/margazhi"
 USE_TYPO_METRICS = 0x80  # fsSelection bit 7: line spacing from the typo metrics, so winDescent can be 0 when no outline goes below the baseline
@@ -72,8 +72,8 @@ COLOUR_FAMILIES = [
 # Kerning of capital pairs, from source/kern-audit.py: half the space beyond
 # the HH gap is removed, in steps of half a pulli.  The lowercase letters have
 # the same shapes, so every case combination gets the same value.
-KERNING = {"FJ": -150, "LT": -100, "LY": -100, "TJ": -100, "YJ": -100,
-           "AT": -50, "DI": -50, "DT": -50, "FA": -50, "LV": -50, "PJ": -50,
+KERNING = {"FJ": -150, "PJ": -150, "LT": -100, "LY": -100, "TJ": -100, "YJ": -100,
+           "AT": -50, "DI": -50, "DT": -50, "FA": -50, "LV": -50,
            "QT": -50, "QV": -50, "QY": -50, "TA": -50, "VJ": -50}
 UV2AGL_INVERSE = {name: code for code, name in UV2AGL.items()}
 NUMBER = re.compile(r"[-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?")
